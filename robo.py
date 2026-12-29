@@ -28,11 +28,11 @@ BRASILIA = timezone(timedelta(hours=-3))
 AGORA = datetime.now(BRASILIA)
 HOJE = AGORA.date()
 LIMITE_PAGINA = 3_000_000
-VERSAO = "3"                        # mude para o robô reler tudo o que já viu
+VERSAO = "4"                        # mude para o robô reler tudo o que já viu
 LEMBRAR_FALTANDO = (3, 1)          # dias antes do prazo
 TRABALHOS = {"Atuação", "Produção"}
 DIAS_VAGA = 15                      # vaga sem prazo some depois disso
-SEM_PUSH = {"Oficina"}             # aparece no app, mas não apita
+SEM_VALOR = "Pagamento não informado"  # avisa mesmo assim, dizendo isso no texto
 
 http = requests.Session()
 http.headers["User-Agent"] = AGENTE
@@ -131,6 +131,18 @@ def vaga(titulo, texto, etiquetas=()):
     return "Atuação" if ATUACAO.search(t) else "Produção" if PRODUCAO.search(t) else None
 
 
+NAO_PAGO = re.compile(r"\bnao remunerad\w+|\bsem (?:remuneracao|cache)\b|\b(?:trabalho|vaga|atuacao|participacao) voluntari[oa]\b|\bnao ha (?:remuneracao|cache)\b|\bcolaborativ[oa] e sem\b|\bpermuta\b")
+PAGO = re.compile(r"\bremunerad[oa]s?\b|\bremuneracao\b(?!:? nao)|\bcaches?\b(?!:? nao)|\bsalarios?\b(?!:? nao)|r\$ ?\d|\bclt\b|\bc\.l\.t\b|\bpj\b|\bbolsa[- ]auxilio\b")
+
+
+def pagamento(texto):
+    """"Remunerado", SEM_VALOR ou None (não pago)."""
+    t = simples(texto)
+    if NAO_PAGO.search(t):
+        return None
+    return "Remunerado" if PAGO.search(t) else SEM_VALOR
+
+
 def trabalho_passou(titulo, texto, publicado):
     """Vaga sem prazo: se todas as datas citadas já passaram, o trabalho acabou."""
     datas = [montar_data(m, publicado) for m in re.finditer(DATA, simples(titulo) + " . " + simples(texto)[:1500])]
@@ -152,7 +164,8 @@ def interessa(titulo, texto):
     t, inicio = simples(titulo), simples(texto)[:1500]
     if FORA.search(t):
         return False
-    fala_de_teatro = TEATRO.search(t) or len(TEATRO.findall(inicio)) >= 2
+    fala_de_teatro = (TEATRO.search(t) or len(TEATRO.findall(inicio)) >= 2
+                      or CHAMADA.search(t) and TEATRO.search(inicio[:600]))
     return bool(fala_de_teatro and CHAMADA.search(t + " " + inicio))
 
 
@@ -316,13 +329,17 @@ def analisar(c):
         raise Descarte("antiga e sem prazo")
 
     t = simples(completo)
+    if not trabalho and tipo_de(c["titulo"], completo) == "Oficina":
+        raise Descarte("oficina ou curso")
+    if trabalho and not pagamento(completo):
+        raise Descarte("trabalho não remunerado")
     detalhes = []
     if re.search(r"inscri\w+[^.]{0,80}\bgratuit", t):
         detalhes.append("Inscrição gratuita")
     if re.search(r"todo o (?:brasil|pais|territorio nacional)|territorio nacional|ambito nacional", t):
         detalhes.append("Aceita todo o Brasil")
-    if re.search(r"(?<!nao )\bremunerad[oa]\b|\bcache\b[^.]{0,25}r\$", t):
-        detalhes.append("Remunerado")
+    if trabalho:
+        detalhes.append(pagamento(completo))
     return {"id": hashlib.sha256(c["link"].encode()).hexdigest()[:12], "titulo": c["titulo"][:180],
             "tipo": trabalho or tipo_de(c["titulo"], completo), "prazo": prazo.isoformat() if prazo else None, "certeza": certeza,
             "detalhes": detalhes, "links": [{"fonte": c["fonte"] if c["fonte"] != "Alerta do Google"
@@ -355,6 +372,8 @@ def juntar(fichas, nova):
         if all(l["url"] != nova["links"][0]["url"] for l in f["links"]):
             f["links"].append(nova["links"][0])
         f["detalhes"] = list(dict.fromkeys(f["detalhes"] + nova["detalhes"]))
+        if "Remunerado" in f["detalhes"] and SEM_VALOR in f["detalhes"]:
+            f["detalhes"].remove(SEM_VALOR)
         antes = f["prazo"]
         if nova["prazo"] and (not antes or nova["prazo"] > antes):
             f.update(prazo=nova["prazo"], certeza=nova["certeza"], lembretes=[])
@@ -375,7 +394,7 @@ def dia_mes(iso):
 def montar_avisos(fichas, prorrogadas):
     """Lista de (aviso, função que marca como enviado)."""
     avisos = []
-    novas = [f for f in fichas if not f["avisado"] and f["tipo"] not in SEM_PUSH]
+    novas = [f for f in fichas if not f["avisado"]]
 
     def marcar_novas(lista):
         return lambda: [f.update(avisado=True) for f in lista]
@@ -453,7 +472,7 @@ def main():
         dias = DIAS_VAGA if f["tipo"] in TRABALHOS else 45
         recente = f["achado_em"][:10] >= (HOJE - timedelta(days=dias)).isoformat()
         chamada = f["tipo"] in TRABALHOS or TITULO_DE_CHAMADA.search(simples(f["titulo"]))
-        if FORA.search(simples(f["titulo"])):
+        if FORA.search(simples(f["titulo"])) or f["tipo"] == "Oficina":
             continue
         if f["prazo"] >= HOJE.isoformat() if f["prazo"] else recente and chamada:
             fichas.append(f)
