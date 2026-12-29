@@ -1,0 +1,17 @@
+{
+  "feeds": [
+    {
+      "nome": "Merda! Artes Cênicas",
+      "url": "https://merda.substack.com/feed",
+      "especializada": true
+    },
+    {
+      "nome": "Conservatório de Tatuí",
+      "url": "https://www.conservatoriodetatui.org.br/feed/"
+    }
+  ],
+  "gdelt": [
+    "(\"festival de teatro\" OR \"mostra de teatro\" OR \"artes cenicas\") inscricoes sourcelang:portuguese",
+    "(dramaturgia OR \"cenas curtas\" OR esquetes) inscricoes sourcelang:portuguese"
+  ]
+}

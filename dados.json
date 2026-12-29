@@ -1,0 +1,91 @@
+{
+ "varredura": "2026-12-28T20:29-03:00",
+ "fontes": [],
+ "fichas": [
+  {
+   "id": "festeju2027",
+   "titulo": "11º Festival Municipal de Teatro de Jundiaí (Festeju 2027)",
+   "tipo": "Festival",
+   "prazo": "2027-01-04",
+   "certeza": "encontrado",
+   "detalhes": [
+    "Inscrição gratuita",
+    "Aceita todo o Brasil"
+   ],
+   "links": [
+    {
+     "fonte": "Novo Dia Notícias",
+     "url": "https://novodianoticias.com.br/2026/12/festeju-2027-abre-inscricoes-para-selecao-de-espetaculos-teatrais/"
+    },
+    {
+     "fonte": "Merda! Artes Cênicas",
+     "url": "https://merda.substack.com/p/inscricoes-abertas-para-o-festival-08c"
+    }
+   ],
+   "achado_em": "2026-12-28T20:29-03:00",
+   "avisado": false,
+   "lembretes": []
+  },
+  {
+   "id": "catarse2027",
+   "titulo": "Catarse - Festival de Cenas Curtas, Indaiatuba",
+   "tipo": "Festival",
+   "prazo": "2027-01-10",
+   "certeza": "encontrado",
+   "detalhes": [
+    "Aceita todo o Brasil"
+   ],
+   "links": [
+    {
+     "fonte": "Merda! Artes Cênicas",
+     "url": "https://merda.substack.com/p/inscricoes-abertas-para-o-catarse"
+    }
+   ],
+   "achado_em": "2026-12-28T20:29-03:00",
+   "avisado": false,
+   "lembretes": []
+  },
+  {
+   "id": "saomateus27",
+   "titulo": "Festival de Teatro de São Mateus, ES",
+   "tipo": "Festival",
+   "prazo": "2027-01-15",
+   "certeza": "encontrado",
+   "detalhes": [
+    "Aceita todo o Brasil"
+   ],
+   "links": [
+    {
+     "fonte": "TC Online",
+     "url": "https://tconline.com.br/sao-mateus-abre-inscricoes-para-festival-de-teatro-aberto-a-grupos-de-todo-o-brasil/"
+    },
+    {
+     "fonte": "Merda! Artes Cênicas",
+     "url": "https://merda.substack.com/p/inscricoes-abertas-para-o-festival-b68"
+    }
+   ],
+   "achado_em": "2026-12-28T20:29-03:00",
+   "avisado": false,
+   "lembretes": []
+  },
+  {
+   "id": "festefe2027",
+   "titulo": "Festefe - Festival de Teatro de Porto Ferreira",
+   "tipo": "Festival",
+   "prazo": "2027-01-15",
+   "certeza": "encontrado",
+   "detalhes": [
+    "Aceita todo o Brasil"
+   ],
+   "links": [
+    {
+     "fonte": "Porto Ferreira Hoje",
+     "url": "https://www.portoferreirahoje.com.br/noticia/2026/12/15/inscricoes-abertas-para-selecao-de-espetaculos-e-oficinas-da-primeira-edicao-do-festefe-em-porto-ferreira/"
+    }
+   ],
+   "achado_em": "2026-12-28T20:29-03:00",
+   "avisado": false,
+   "lembretes": []
+  }
+ ]
+}
