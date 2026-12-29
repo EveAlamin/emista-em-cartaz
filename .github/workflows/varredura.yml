@@ -1,4 +1,4 @@
-name: Varredura
+name: Varredura-nova
 on:
   schedule:
     - cron: "17 11 * * *"
