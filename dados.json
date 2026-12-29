@@ -1,5 +1,5 @@
 {
- "varredura": "2026-12-29T11:47-03:00",
+ "varredura": "2026-12-29T12:30-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
@@ -34,6 +34,14 @@
    "ok": true
   },
   {
+   "nome": "Concursos em Minas Gerais",
+   "ok": true
+  },
+  {
+   "nome": "Concursos nacionais",
+   "ok": true
+  },
+  {
    "nome": "Alerta do Google 1",
    "ok": true
   },
@@ -60,9 +68,308 @@
   {
    "nome": "Alerta do Google 7",
    "ok": true
+  },
+  {
+   "nome": "Alerta do Google 8",
+   "ok": true
+  },
+  {
+   "nome": "Alerta do Google 9",
+   "ok": true
+  },
+  {
+   "nome": "Alerta do Google 10",
+   "ok": true
+  },
+  {
+   "nome": "Alerta do Google 11",
+   "ok": true
+  },
+  {
+   "nome": "Alerta do Google 12",
+   "ok": true
+  },
+  {
+   "nome": "Alerta do Google 13",
+   "ok": true
   }
  ],
  "fichas": [
+  {
+   "id": "9501f5c2d976",
+   "titulo": "Processo seletivo Prefeitura de Alfenas (MG) é anunciado",
+   "tipo": "Concurso",
+   "prazo": "2027-01-12",
+   "certeza": "encontrado",
+   "abre": "2026-12-29",
+   "prova": "2027-01-31",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Até R$ 2.205",
+    "Nível médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/29/processo-seletivo-prefeitura-de-alfenas-mg-e-anunciado/"
+    }
+   ],
+   "achado_em": "2026-12-29T12:30-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "512ecb40a63d",
+   "titulo": "Processo seletivo da Prefeitura de Volta Grande (MG): saiu edital",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Até R$ 1.621",
+    "Nível médio"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/29/processo-seletivo-da-prefeitura-de-volta-grande-mg-saiu-edital/"
+    }
+   ],
+   "achado_em": "2026-12-29T12:30-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "99e9871387ef",
+   "titulo": "Processo seletivo Câmara de Pequi (MG): edital e incrições",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Até R$ 3.574",
+    "Nível superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/29/processo-seletivo-camara-de-pequi-mg-edital-e-incricoes/"
+    }
+   ],
+   "achado_em": "2026-12-29T12:30-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "e6d66340e976",
+   "titulo": "Prefeitura de Camanducaia, MG, anuncia processo seletivo",
+   "tipo": "Concurso",
+   "prazo": "2027-01-08",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": "2027-01-12",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Até R$ 9.860",
+    "Nível médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/28/prefeitura-de-camanducaia-mg-anuncia-processo-seletivo/"
+    }
+   ],
+   "achado_em": "2026-12-29T12:30-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "f50f4300cda1",
+   "titulo": "Prefeitura de Mercês, Minas Gerais, oferece 25 vagas em seleção",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": "2027-04-25",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "25 vagas",
+    "Até R$ 3.242",
+    "Nível médio"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/28/prefeitura-de-merces-minas-gerais-oferece-25-vagas-em-selecao/"
+    }
+   ],
+   "achado_em": "2026-12-29T12:30-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "59cbb6adc39b",
+   "titulo": "Concurso Banco Central (BACEN) tem edital publicado",
+   "tipo": "Concurso",
+   "prazo": "2027-02-04",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": "2027-04-11",
+   "lugares": [
+    "br",
+    "mg"
+   ],
+   "onde": "Nacional",
+   "detalhes": [
+    "150 vagas",
+    "Até R$ 20.000",
+    "Nível médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concurso-banco-central/"
+    }
+   ],
+   "achado_em": "2026-12-29T12:30-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "088f37fcb326",
+   "titulo": "Concurso ANPD tem edital publicado: 50 vagas abertas",
+   "tipo": "Concurso",
+   "prazo": "2027-01-25",
+   "certeza": "encontrado",
+   "abre": "2026-12-28",
+   "prova": "2027-04-18",
+   "lugares": [
+    "br",
+    "mg"
+   ],
+   "onde": "Nacional",
+   "detalhes": [
+    "50 vagas",
+    "Até R$ 17.726",
+    "Nível superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos nacionais",
+     "url": "https://concursosnobrasil.com/concursos/2026/12/21/concurso-anpd-tem-edital-publicado-50-vagas-abertas/"
+    }
+   ],
+   "achado_em": "2026-12-29T12:30-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "17b0bf2c4126",
+   "titulo": "Concurso Receita Federal: edital publicado com 146 vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-02-04",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "br",
+    "mg"
+   ],
+   "onde": "Nacional",
+   "detalhes": [
+    "146 vagas",
+    "Até R$ 22.922",
+    "Nível superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos nacionais",
+     "url": "https://concursosnobrasil.com/concursos/2026/12/18/concurso-receita-federal-edital-publicado-com-146-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-29T12:30-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "aa05b25163c7",
+   "titulo": "Processo seletivo Marinha SMV para Praças: edital com 678 vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-02-03",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "br",
+    "mg"
+   ],
+   "onde": "Nacional",
+   "detalhes": [
+    "Processo seletivo",
+    "678 vagas",
+    "Nível fundamental, médio e técnico"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos nacionais",
+     "url": "https://concursosnobrasil.com/concursos/2026/12/11/processo-seletivo-marinha-smv-para-pracas-edital-com-678-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-29T12:30-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "186be8b857cf",
+   "titulo": "Concurso COFEN: confira edital, vagas e inscrições",
+   "tipo": "Concurso",
+   "prazo": "2027-01-11",
+   "certeza": "encontrado",
+   "abre": "2026-11-26",
+   "prova": null,
+   "lugares": [
+    "br"
+   ],
+   "onde": "Nacional",
+   "detalhes": [
+    "450 vagas",
+    "Até R$ 18.951",
+    "Nível superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos nacionais",
+     "url": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/"
+    }
+   ],
+   "achado_em": "2026-12-29T12:30-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
   {
    "id": "63f9bd80b047",
    "titulo": "Figuração remunerada para a série Asas do Destino: clientes, garçons e bartenders em São Paulo",
@@ -80,7 +387,11 @@
    ],
    "achado_em": "2026-12-29T11:47-03:00",
    "avisado": true,
-   "lembretes": []
+   "lembretes": [],
+   "lugares": [
+    "outro"
+   ],
+   "onde": "São Paulo"
   },
   {
    "id": "f9fa1350059f",
@@ -118,7 +429,11 @@
    "avisado": true,
    "lembretes": [
     1
-   ]
+   ],
+   "lugares": [
+    "outro"
+   ],
+   "onde": "São Paulo"
   },
   {
    "id": "5434f43ecd5b",
@@ -137,7 +452,11 @@
    ],
    "achado_em": "2026-12-28T23:51-03:00",
    "avisado": true,
-   "lembretes": []
+   "lembretes": [],
+   "lugares": [
+    "outro"
+   ],
+   "onde": "Paraná, São Paulo"
   },
   {
    "id": "686dd601f054",
@@ -156,7 +475,11 @@
    ],
    "achado_em": "2026-12-28T23:51-03:00",
    "avisado": true,
-   "lembretes": []
+   "lembretes": [],
+   "lugares": [
+    "outro"
+   ],
+   "onde": "São Paulo"
   },
   {
    "id": "festeju2027",
