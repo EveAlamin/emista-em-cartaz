@@ -1,0 +1,36 @@
+name: Varredura
+on:
+  schedule:
+    - cron: "17 11 * * *"
+    - cron: "17 15 * * *"
+    - cron: "17 20 * * *"
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: varredura
+jobs:
+  varrer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Procurar oportunidades e avisar
+        env:
+          CHAVE_PRIVADA: ${{ secrets.CHAVE_PRIVADA }}
+          CELULAR: ${{ secrets.CELULAR }}
+          CONTATO: ${{ secrets.CONTATO }}
+          ALERTAS: ${{ secrets.ALERTAS }}
+        run: python robo.py
+      - name: Guardar o que foi encontrado
+        if: always()
+        run: |
+          git config user.name "Robô EMI’Stá em cartaz"
+          git config user.email "robo@users.noreply.github.com"
+          git add dados.json vistos.json
+          git diff --cached --quiet || (git commit -m "Varredura" && git push)
