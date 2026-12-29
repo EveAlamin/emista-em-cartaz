@@ -1,5 +1,5 @@
 {
- "varredura": "2026-12-29T12:30-03:00",
+ "varredura": "2026-12-29T15:55-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
@@ -237,7 +237,7 @@
    "tipo": "Concurso",
    "prazo": "2027-02-04",
    "certeza": "encontrado",
-   "abre": null,
+   "abre": "2027-01-04",
    "prova": "2027-04-11",
    "lugares": [
     "br",
@@ -253,6 +253,10 @@
     {
      "fonte": "Concursos em Minas Gerais",
      "url": "https://concursosnobrasil.com/concurso-banco-central/"
+    },
+    {
+     "fonte": "g1.globo.com",
+     "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/28/banco-central-concurso-vagas-salarios.ghtml"
     }
    ],
    "achado_em": "2026-12-29T12:30-03:00",
