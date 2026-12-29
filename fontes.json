@@ -32,6 +32,16 @@
     {
       "nome": "Conservatório de Tatuí",
       "url": "https://www.conservatoriodetatui.org.br/feed/"
+    },
+    {
+      "nome": "Concursos em Minas Gerais",
+      "url": "https://www.concursosnobrasil.com/concursos/mg/feed/",
+      "concursos": true
+    },
+    {
+      "nome": "Concursos nacionais",
+      "url": "https://www.concursosnobrasil.com/concursos/br/feed/",
+      "concursos": true
     }
   ],
   "gdelt": []
