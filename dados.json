@@ -1,9 +1,25 @@
 {
- "varredura": "2026-12-28T23:42-03:00",
+ "varredura": "2026-12-28T23:51-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
    "ok": false
+  },
+  {
+   "nome": "Guia do Ator",
+   "ok": true
+  },
+  {
+   "nome": "A Broadway é Aqui!",
+   "ok": true
+  },
+  {
+   "nome": "SP Escola de Teatro",
+   "ok": true
+  },
+  {
+   "nome": "Agenda Arte e Cultura",
+   "ok": true
   },
   {
    "nome": "Conservatório de Tatuí",
@@ -36,13 +52,113 @@
   {
    "nome": "Notícias do mundo 1",
    "ok": false
-  },
-  {
-   "nome": "Notícias do mundo 2",
-   "ok": false
   }
  ],
  "fichas": [
+  {
+   "id": "eb582f319e40",
+   "titulo": "Edital Instituto Evoé e Sala EMS: R$ 25 mil e temporada no Teatro BTG Pactual Hall para 5 peças inéditas",
+   "tipo": "Edital",
+   "prazo": "2026-12-30",
+   "certeza": "encontrado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "Guia do Ator",
+     "url": "https://guiadoator.com.br/edital-instituto-evoe-e-sala-ems-r-25-mil-e-temporada-no-teatro-btg-pactual-hall-para-5-pecas-ineditas/"
+    }
+   ],
+   "achado_em": "2026-12-28T23:51-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "444f60686702",
+   "titulo": "Curso profissionalizante de teatro em São Paulo: turmas de março de 2027 na BRAAPA",
+   "tipo": "Oficina",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "Guia do Ator",
+     "url": "https://guiadoator.com.br/curso-profissionalizante-de-teatro-em-sao-paulo-turmas-de-marco-de-2027-na-braapa/"
+    }
+   ],
+   "achado_em": "2026-12-28T23:51-03:00",
+   "avisado": false,
+   "lembretes": []
+  },
+  {
+   "id": "5434f43ecd5b",
+   "titulo": "Editais abertos para artistas: teatro, música e espaços culturais",
+   "tipo": "Edital",
+   "prazo": "2027-01-04",
+   "certeza": "conferir",
+   "detalhes": [
+    "Aceita todo o Brasil"
+   ],
+   "links": [
+    {
+     "fonte": "Guia do Ator",
+     "url": "https://guiadoator.com.br/editais-abertos-para-artistas-teatro-musica-e-espacos-culturais/"
+    }
+   ],
+   "achado_em": "2026-12-28T23:51-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "686dd601f054",
+   "titulo": "A Bela e a Fera: produtoras do musical abrem audições em SP para temporada de 2027",
+   "tipo": "Audição",
+   "prazo": "2027-01-24",
+   "certeza": "encontrado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "A Broadway é Aqui!",
+     "url": "https://abroadwayeaqui.com.br/a-bela-e-a-fera-produtoras-do-musical-abrem-audicoes-em-sp-para-temporada-de-2027/"
+    }
+   ],
+   "achado_em": "2026-12-28T23:51-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "1d978cca4c90",
+   "titulo": "Retrospectiva 2026: um ano histórico de conquistas, expansão e novos horizontes para a SP Escola Superior de Teatro",
+   "tipo": "Edital",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "SP Escola de Teatro",
+     "url": "https://www.spescoladeteatro.org.br/noticia/retrospectiva-2026-um-ano-historico-de-conquistas-expansao-e-novos-horizontes-para-a-sp-escola-superior-de-teatro/"
+    }
+   ],
+   "achado_em": "2026-12-28T23:51-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "74e3a8f912da",
+   "titulo": "Ambev VOA 2026 recebe performance teatral da SP Escola Superior de Teatro em evento de encerramento",
+   "tipo": "Edital",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "SP Escola de Teatro",
+     "url": "https://www.spescoladeteatro.org.br/noticia/ambev-voa-2026-recebe-performance-teatral-da-sp-escola-superior-de-teatro-em-evento-de-encerramento/"
+    }
+   ],
+   "achado_em": "2026-12-28T23:51-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
   {
    "id": "festeju2027",
    "titulo": "11º Festival Municipal de Teatro de Jundiaí (Festeju 2027)",
