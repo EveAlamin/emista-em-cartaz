@@ -26,7 +26,5 @@
       "url": "https://www.conservatoriodetatui.org.br/feed/"
     }
   ],
-  "gdelt": [
-    "(\"festival de teatro\" OR \"mostra de teatro\" OR \"concurso de dramaturgia\" OR \"cenas curtas\") inscricoes sourcelang:portuguese"
-  ]
+  "gdelt": []
 }

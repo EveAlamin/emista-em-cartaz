@@ -39,6 +39,8 @@ MESES = {m: i for i, m in enumerate(
     "janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro".split(), 1)}
 TEATRO = re.compile(r"\bteatr\w*|\bdramaturg\w*|\bmonologos?\b|\besquetes?\b|\bcenas curtas\b|\bartes cenicas\b|\bpecas curtas\b")
 CHAMADA = re.compile(r"\binscri\w+|\binscrev\w+|\bchamamento\b|\bconvocatoria\b|\baudic(?:ao|oes)\b|\bcredenciamento\b")
+# Sem prazo, só entra se o próprio título disser que é uma chamada.
+TITULO_DE_CHAMADA = re.compile(CHAMADA.pattern + r"|\bedita(?:l|is)\b|\bselecao\b|\bseleciona\w*|\bvagas?\b|\bconcurso\b|\bcursos?\b|\boficinas?\b|\bresidencias?\b")
 FORA = re.compile(
     r"\bingressos?\b|\bresultado\b|\bselecionad[oa]s\b|\bvencedor\w*|\bsortead[oa]s\b|\baprovad[oa]s\b|\bclassificad[oa]s\b|\bhabilitad[oa]s\b|"
     r"\binscricoes encerradas\b|\bencerra(?:m|ram)? (?:as )?inscricoes\b|\bjurados?\b|\bcinema\b|\baudiovisual\b")
@@ -268,6 +270,8 @@ def analisar(c):
         prazo, certeza = achar_prazo(completo, publicado)
     if prazo and (prazo < HOJE or prazo > HOJE + timedelta(days=400)):
         raise Descarte(f"prazo {prazo:%d/%m/%Y}")
+    if not prazo and not TITULO_DE_CHAMADA.search(simples(c["titulo"])):
+        raise Descarte("notícia, não chamada")
     if not prazo and (not publicado or publicado < HOJE - timedelta(days=30)):
         raise Descarte("antiga e sem prazo")
 
@@ -396,7 +400,7 @@ def main():
     teste = "--teste" in sys.argv
     dados = carregar(DADOS, {"fichas": []})
     vistos = carregar(VISTOS, {})
-    fichas = [f for f in dados["fichas"] if not f["prazo"] and f["achado_em"][:10] >= (HOJE - timedelta(days=45)).isoformat()
+    fichas = [f for f in dados["fichas"] if not f["prazo"] and TITULO_DE_CHAMADA.search(simples(f["titulo"])) and f["achado_em"][:10] >= (HOJE - timedelta(days=45)).isoformat()
               or f["prazo"] and f["prazo"] >= HOJE.isoformat()]
     situacao, prorrogadas, contagem = [], [], {"nova": 0, "prorrogada": 0, "repetida": 0}
     for nome, ler in fontes():
