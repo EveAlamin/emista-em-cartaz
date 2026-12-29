@@ -1,4 +1,4 @@
-name: Varredura-nova
+name: Varredura
 on:
   schedule:
     - cron: "17 11 * * *"
@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: varredura
+  group: varredura-2
 jobs:
   varrer:
     runs-on: ubuntu-latest
@@ -30,7 +30,7 @@ jobs:
       - name: Guardar o que foi encontrado
         if: always()
         run: |
-          git config user.name "Robô EMI’Stá em cartaz"
-          git config user.email "robo@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add dados.json vistos.json
           git diff --cached --quiet || (git commit -m "Varredura" && git push)
