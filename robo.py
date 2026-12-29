@@ -28,8 +28,10 @@ BRASILIA = timezone(timedelta(hours=-3))
 AGORA = datetime.now(BRASILIA)
 HOJE = AGORA.date()
 LIMITE_PAGINA = 3_000_000
-VERSAO = "2"                        # mude para o robô reler tudo o que já viu
+VERSAO = "3"                        # mude para o robô reler tudo o que já viu
 LEMBRAR_FALTANDO = (3, 1)          # dias antes do prazo
+TRABALHOS = {"Atuação", "Produção"}
+DIAS_VAGA = 15                      # vaga sem prazo some depois disso
 SEM_PUSH = {"Oficina"}             # aparece no app, mas não apita
 
 http = requests.Session()
@@ -37,21 +39,32 @@ http.headers["User-Agent"] = AGENTE
 
 MESES = {m: i for i, m in enumerate(
     "janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro".split(), 1)}
-TEATRO = re.compile(r"\bteatr\w*|\bdramaturg\w*|\bmonologos?\b|\besquetes?\b|\bcenas curtas\b|\bartes cenicas\b|\bpecas curtas\b")
+TEATRO = re.compile(r"\bth?eatr\w*|\bdramaturg\w*|\bmonologos?\b|\besquetes?\b|\bcenas curtas\b|\bartes cenicas\b|\bpecas curtas\b")
 CHAMADA = re.compile(r"\binscri\w+|\binscrev\w+|\bchamamento\b|\bconvocatoria\b|\baudic(?:ao|oes)\b|\bcredenciamento\b")
 # Sem prazo, só entra se o próprio título disser que é uma chamada.
 TITULO_DE_CHAMADA = re.compile(CHAMADA.pattern + r"|\bedita(?:l|is)\b|\bselecao\b|\bseleciona\w*|\bvagas?\b|\bconcurso\b|\bcursos?\b|\boficinas?\b|\bresidencias?\b")
 FORA = re.compile(
-    r"\bingressos?\b|\bresultado\b|\bselecionad[oa]s\b|\bvencedor\w*|\bsortead[oa]s\b|\baprovad[oa]s\b|\bclassificad[oa]s\b|\bhabilitad[oa]s\b|"
-    r"\binscricoes encerradas\b|\bencerra(?:m|ram)? (?:as )?inscricoes\b|\bjurados?\b|\bcinema\b|\baudiovisual\b")
-DATA = (r"(?P<d>\d{1,2})[ºo°]?\s*(?:de\s+(?P<mes>" + "|".join(MESES) + r")(?:\s+de\s+(?P<a1>20\d\d))?"
+    r"\bingressos?\b|\bresultados?\b|\bselecionou\b|\bcontempl(?:ou|ad[oa]s?)\b|\bpremiou\b|\bselecionad[oa]s\b|\bvencedor\w*|\bsortead[oa]s\b|\baprovad[oa]s\b|\bclassificad[oa]s\b|\bhabilitad[oa]s\b|"
+    r"\binscricoes encerradas\b|\bencerra(?:m|ram)? (?:as )?inscricoes\b|\bjurados?\b")
+TELA = re.compile(r"\bcinema\b|\baudiovisual\b")          # só entra se for vaga
+_ATUA = r"\bfigura(?:cao|ntes?)\b|\bcasting\b|\bmarcacao de cena\b|\belenco\b|\bator(?:es)?\b|\batriz(?:es)?\b|\baudic(?:ao|oes)\b"
+_PROD = (r"\bprodutor\w*|\bassistente (?:tecnic\w+(?:\(a\))? )?de (?:producao|direcao|palco|cenografia|figurino|iluminacao)\b|"
+         r"\b(?:tecnic|operador|supervisor|coordenador)\S*[^.]{0,20}\b(?:palco|iluminacao|luz|som|producao)\b|\bcontrarregra\b|"
+         r"\bcenotecnic\w*|\bcamareir\w*|\bdire(?:tor|cao) de cena\b|\bfigurinista\b|\bcenograf\w*|\biluminador\w*|\bproducao (?:cultural|teatral|executiva)\b")
+ATUACAO, PRODUCAO = re.compile(_ATUA), re.compile(_PROD)
+OFERTA = re.compile(r"\bvagas?\b|\bcadastros?\b|\bselecao\b|\btestes? (?:de|para)\b|\baudic(?:ao|oes)\b|\bcasting\b|\bfiguracao\b|\bmarcacao de cena\b|"
+                    r"\b(?:busca|procura|contrata|convoca|recruta|seleciona)\w*\b[^.]{0,60}(?:" + _ATUA + "|" + _PROD + ")")
+SETOR = re.compile(r"\bth?eatr\w*|\btv\b|\btelevis\w+|\bseries?\b|\bnovelas?\b|\bstreaming\b|\bespetacul\w+|\bmusica(?:l|is)\b|\bpalco\b|"
+                   r"\bcenic\w+|\bfilmes?\b|\blonga\b|\bcurta\b|\bcinema\b|\baudiovisual\b|\bproducao cultural\b")
+DATA = (r"(?P<d>\d{1,2})[ºo°]?\s*(?:(?:de\s+|/\s*)(?P<mes>" + "|".join(MESES) + r")(?:\s+de\s+(?P<a1>20\d\d))?"
         r"|/(?P<m>\d{1,2})(?:/(?P<a2>20\d\d|\d\d))?)(?!\d)")
 GENERICAS = set("""a o as os e de do da dos das em no na nos nas para por com ate um uma ao aos todo toda pais brasil
 inscricoes inscricao abertas aberta aberto abre abrem abriu prorrogadas prorroga prorrogado prorrogacao seguem segue
 ultimos dias prazo festival festivais mostra concurso edital editais selecao teatro teatral teatrais artes cenicas
 cenas curtas espetaculos espetaculo grupos grupo companhias artistas nacional estadual municipal projeto projetos
 programa chamamento publico publica convocatoria propostas artisticas participar recebe estao edicao novo nova
-cultura secretaria prefeitura ja retorna oficinas primeira dramaturgia estudantil pecas""".split())
+cultura secretaria prefeitura ja retorna oficinas primeira dramaturgia estudantil pecas sao paulo rio janeiro
+figuracao figurantes elenco casting audicao audicoes atores atrizes ator atriz remunerada remunerado serie novela musical vaga vagas""".split())
 
 
 # ---------- texto ----------
@@ -84,10 +97,10 @@ def achar_prazo(texto, publicado):
     t = simples(texto)
     achadas = []
     for frase in re.split(r"(?<=[a-z0-9)])[.!?;]\s+(?=[a-z])|\s\|\s", t):
-        if not (CHAMADA.search(frase) or re.search(r"\b(?:participar|candidatar(?:-se)?)\s+ate\b|\bprazo\b[^.]{0,30}\bate\b|\bmaterial\b[^.]{0,40}\bate\b", frase)):
+        if not (CHAMADA.search(frase) or re.search(r"\b(?:participar|candidatar(?:-se)?)\s+ate\b|\bprazo\b[^.]{0,30}\bate\b|\b(?:material|envi(?:e|ar|em)|candidat\w+|cadastros?)\b[^.]{0,40}\bate\b", frase)):
             continue
         # "de 3 de novembro a 19 de fevereiro": vale a segunda data
-        periodo = [montar_data(m, publicado) for m in re.finditer(r"\binscri\w+[^.]{0,60}?\bde\s+" + re.sub(r"\?P<\w+>", "?:", DATA) + r"[^.]{0,12}?\s(?:a|ate)\s+(?:o dia\s+)?" + DATA, frase)]
+        periodo = [montar_data(m, publicado) for m in re.finditer(r"\binscri\w+[^.]{0,60}?(?:\bde\s+)?\b" + re.sub(r"\?P<\w+>", "?:", DATA) + r"[^.]{0,12}?\s(?:a|ate)\s+(?:o dia\s+)?" + DATA, frase)]
         if any(periodo):
             achadas += periodo
             continue
@@ -107,9 +120,27 @@ def achar_prazo(texto, publicado):
     return escolhida, "encontrado" if len(unicas) == 1 else "conferir"
 
 
+def vaga(titulo, texto, etiquetas=()):
+    """Devolve "Atuação" ou "Produção" se for oferta de trabalho em teatro, TV ou cinema."""
+    t = simples(titulo)
+    if re.search(r"\bcursos?\b|\bworkshop\b|\bpalestra\b|\baulas?\b|\boficina de (?!selecao)", t):
+        return None
+    mural = any(re.search(r"\bvagas?\b|\btrabalhos?\b|\btestes\b", simples(e)) for e in etiquetas)
+    if not (mural or OFERTA.search(t)) or not SETOR.search(t + " " + simples(texto)[:3000]):
+        return None
+    return "Atuação" if ATUACAO.search(t) else "Produção" if PRODUCAO.search(t) else None
+
+
+def trabalho_passou(titulo, texto, publicado):
+    """Vaga sem prazo: se todas as datas citadas já passaram, o trabalho acabou."""
+    datas = [montar_data(m, publicado) for m in re.finditer(DATA, simples(titulo) + " . " + simples(texto)[:1500])]
+    datas = [d for d in datas if d]
+    return bool(datas) and max(datas) < HOJE
+
+
 def tipo_de(titulo, texto):
     t = simples(titulo)
-    for nome, padrao in (("Dramaturgia", r"dramaturg|texto teatral"), ("Audição", r"audic|elenco|\bator\b|atores|atriz"),
+    for nome, padrao in (("Dramaturgia", r"dramaturg|texto teatral"), ("Atuação", r"audic|elenco|\bator\b|atores|atriz"),
                          ("Festival", r"festival|mostra|cenas curtas|esquete|\bfest\w+"),
                          ("Oficina", r"oficina|curso|residencia|formacao|\baulas?\b")):
         if re.search(padrao, t):
@@ -204,7 +235,7 @@ def ler_feed(nome, url, especializada=False):
         resumo = limpar(e.get("summary", ""))
         yield {"titulo": limpar(e.get("title", "")), "link": link,
                "fonte": "Merda! Artes Cênicas" if da_merda else nome,
-               "publicado": data_do_feed(e), "resumo": resumo,
+               "publicado": data_do_feed(e), "resumo": resumo, "etiquetas": [x.get("term") or "" for x in e.get("tags", [])],
                "texto": limpar(completo) if len(completo) > 600 else "", "especializada": especializada or da_merda}
 
 
@@ -249,7 +280,8 @@ def analisar(c):
         raise Descarte("não é chamada aberta")
     texto, publicado = c["texto"], c["publicado"]
     if not texto:
-        if not (TEATRO.search(simples(c["titulo"] + " " + c["resumo"])) or CHAMADA.search(simples(c["titulo"]))):
+        t = simples(c["titulo"])
+        if not (TEATRO.search(t + " " + simples(c["resumo"])) or CHAMADA.search(t) or OFERTA.search(t)):
             raise Descarte("não fala de teatro")
         try:
             texto, na_pagina = ler_pagina(c["link"])
@@ -258,7 +290,10 @@ def analisar(c):
             c["nao_abriu"] = True
             print(f"  não abri {urlparse(c['link']).netloc}: {type(erro).__name__}")
     completo = f"{c['titulo']} . {c['resumo']} . {texto}"
-    if not interessa(c["titulo"], f"{c['resumo']} . {texto}"):
+    trabalho = vaga(c["titulo"], f"{c['resumo']} . {texto}", c.get("etiquetas", ()))
+    if TELA.search(simples(c["titulo"])) and not trabalho:
+        raise Descarte("cinema, sem vaga")
+    if not trabalho and not interessa(c["titulo"], f"{c['resumo']} . {texto}"):
         raise Descarte("não fala de teatro com inscrição")
 
     prazo, certeza = None, "nao_informado"
@@ -270,7 +305,12 @@ def analisar(c):
         prazo, certeza = achar_prazo(completo, publicado)
     if prazo and (prazo < HOJE or prazo > HOJE + timedelta(days=400)):
         raise Descarte(f"prazo {prazo:%d/%m/%Y}")
-    if not prazo and not TITULO_DE_CHAMADA.search(simples(c["titulo"])):
+    if trabalho and not prazo:
+        if not publicado or publicado < HOJE - timedelta(days=DIAS_VAGA):
+            raise Descarte("vaga antiga e sem prazo")
+        if trabalho_passou(c["titulo"], texto, publicado):
+            raise Descarte("trabalho já aconteceu")
+    if not prazo and not trabalho and not TITULO_DE_CHAMADA.search(simples(c["titulo"])):
         raise Descarte("notícia, não chamada")
     if not prazo and (not publicado or publicado < HOJE - timedelta(days=30)):
         raise Descarte("antiga e sem prazo")
@@ -281,8 +321,10 @@ def analisar(c):
         detalhes.append("Inscrição gratuita")
     if re.search(r"todo o (?:brasil|pais|territorio nacional)|territorio nacional|ambito nacional", t):
         detalhes.append("Aceita todo o Brasil")
+    if re.search(r"(?<!nao )\bremunerad[oa]\b|\bcache\b[^.]{0,25}r\$", t):
+        detalhes.append("Remunerado")
     return {"id": hashlib.sha256(c["link"].encode()).hexdigest()[:12], "titulo": c["titulo"][:180],
-            "tipo": tipo_de(c["titulo"], completo), "prazo": prazo.isoformat() if prazo else None, "certeza": certeza,
+            "tipo": trabalho or tipo_de(c["titulo"], completo), "prazo": prazo.isoformat() if prazo else None, "certeza": certeza,
             "detalhes": detalhes, "links": [{"fonte": c["fonte"] if c["fonte"] != "Alerta do Google"
                                              else urlparse(c["link"]).netloc.removeprefix("www."), "url": c["link"]}],
             "achado_em": AGORA.isoformat(timespec="minutes"), "avisado": False, "lembretes": [],
@@ -290,6 +332,11 @@ def analisar(c):
 
 
 def mesmo_evento(nova, velha):
+    if nova["links"][0]["url"] in [l["url"] for l in velha["links"]]:
+        return True
+    if "Produção" in (nova["tipo"], velha["tipo"]):          # vagas do mesmo lugar são parecidas: exigir título quase igual
+        x, y = (set(re.findall(r"[a-z]{3,}", simples(f["titulo"]))) for f in (nova, velha))
+        return nova["tipo"] == velha["tipo"] and len(x & y) >= 0.7 * len(x | y) and (nova["prazo"] == velha["prazo"] or not nova["prazo"] or not velha["prazo"])
     a, b = nomes(nova["titulo"]), nomes(velha["titulo"])
     comuns = a & b
     parecido = bool(comuns) and len(comuns) >= 0.6 * min(len(a), len(b))
@@ -400,8 +447,16 @@ def main():
     teste = "--teste" in sys.argv
     dados = carregar(DADOS, {"fichas": []})
     vistos = carregar(VISTOS, {})
-    fichas = [f for f in dados["fichas"] if not f["prazo"] and TITULO_DE_CHAMADA.search(simples(f["titulo"])) and f["achado_em"][:10] >= (HOJE - timedelta(days=45)).isoformat()
-              or f["prazo"] and f["prazo"] >= HOJE.isoformat()]
+    fichas = []
+    for f in dados["fichas"]:
+        f["tipo"] = "Atuação" if f["tipo"] == "Audição" else f["tipo"]
+        dias = DIAS_VAGA if f["tipo"] in TRABALHOS else 45
+        recente = f["achado_em"][:10] >= (HOJE - timedelta(days=dias)).isoformat()
+        chamada = f["tipo"] in TRABALHOS or TITULO_DE_CHAMADA.search(simples(f["titulo"]))
+        if FORA.search(simples(f["titulo"])):
+            continue
+        if f["prazo"] >= HOJE.isoformat() if f["prazo"] else recente and chamada:
+            fichas.append(f)
     situacao, prorrogadas, contagem = [], [], {"nova": 0, "prorrogada": 0, "repetida": 0}
     for nome, ler in fontes():
         try:
