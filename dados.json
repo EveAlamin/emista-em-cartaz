@@ -1,5 +1,5 @@
 {
- "varredura": "2026-12-29T11:18-03:00",
+ "varredura": "2026-12-29T11:47-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
@@ -7,6 +7,14 @@
   },
   {
    "nome": "Guia do Ator",
+   "ok": true
+  },
+  {
+   "nome": "SP Escola de Teatro: vagas",
+   "ok": true
+  },
+  {
+   "nome": "Click Museus: vagas",
    "ok": true
   },
   {
@@ -56,19 +64,40 @@
  ],
  "fichas": [
   {
-   "id": "bdfa184d194b",
-   "titulo": "Resende selecionou 33 projetos culturais pela Aldir Blanc em 2026 - O Fluminense",
-   "tipo": "Festival",
-   "prazo": "2027-01-29",
-   "certeza": "conferir",
-   "detalhes": [],
+   "id": "63f9bd80b047",
+   "titulo": "Figuração remunerada para a série Asas do Destino: clientes, garçons e bartenders em São Paulo",
+   "tipo": "Atuação",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "detalhes": [
+    "Remunerado"
+   ],
    "links": [
     {
-     "fonte": "ofluminense.com.br",
-     "url": "https://ofluminense.com.br/resende-33-projetos-aldir-blanc-balanco-cultura-2026/"
+     "fonte": "Guia do Ator",
+     "url": "https://guiadoator.com.br/figuracao-remunerada-para-a-serie-asas-do-destino-clientes-garcons-e-bartenders-em-sao-paulo/"
     }
    ],
-   "achado_em": "2026-12-29T11:18-03:00",
+   "achado_em": "2026-12-29T11:47-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "f9fa1350059f",
+   "titulo": "Vaga para Produtor(a)- Operacional- Fundação Osesp",
+   "tipo": "Produção",
+   "prazo": "2027-01-06",
+   "certeza": "encontrado",
+   "detalhes": [
+    "Remunerado"
+   ],
+   "links": [
+    {
+     "fonte": "Click Museus: vagas",
+     "url": "https://clickmuseus.com.br/vaga-para-produtora-operacional-fundacao-osesp/"
+    }
+   ],
+   "achado_em": "2026-12-29T11:47-03:00",
    "avisado": true,
    "lembretes": []
   },
@@ -92,23 +121,6 @@
    ]
   },
   {
-   "id": "444f60686702",
-   "titulo": "Curso profissionalizante de teatro em São Paulo: turmas de março de 2027 na BRAAPA",
-   "tipo": "Oficina",
-   "prazo": null,
-   "certeza": "nao_informado",
-   "detalhes": [],
-   "links": [
-    {
-     "fonte": "Guia do Ator",
-     "url": "https://guiadoator.com.br/curso-profissionalizante-de-teatro-em-sao-paulo-turmas-de-marco-de-2027-na-braapa/"
-    }
-   ],
-   "achado_em": "2026-12-28T23:51-03:00",
-   "avisado": false,
-   "lembretes": []
-  },
-  {
    "id": "5434f43ecd5b",
    "titulo": "Editais abertos para artistas: teatro, música e espaços culturais",
    "tipo": "Edital",
@@ -130,10 +142,12 @@
   {
    "id": "686dd601f054",
    "titulo": "A Bela e a Fera: produtoras do musical abrem audições em SP para temporada de 2027",
-   "tipo": "Audição",
+   "tipo": "Atuação",
    "prazo": "2027-01-24",
    "certeza": "encontrado",
-   "detalhes": [],
+   "detalhes": [
+    "Pagamento não informado"
+   ],
    "links": [
     {
      "fonte": "A Broadway é Aqui!",
