@@ -1,5 +1,5 @@
 {
- "varredura": "2026-12-29T00:12-03:00",
+ "varredura": "2026-12-29T11:18-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
@@ -55,6 +55,23 @@
   }
  ],
  "fichas": [
+  {
+   "id": "bdfa184d194b",
+   "titulo": "Resende selecionou 33 projetos culturais pela Aldir Blanc em 2026 - O Fluminense",
+   "tipo": "Festival",
+   "prazo": "2027-01-29",
+   "certeza": "conferir",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "ofluminense.com.br",
+     "url": "https://ofluminense.com.br/resende-33-projetos-aldir-blanc-balanco-cultura-2026/"
+    }
+   ],
+   "achado_em": "2026-12-29T11:18-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
   {
    "id": "eb582f319e40",
    "titulo": "Edital Instituto Evoé e Sala EMS: R$ 25 mil e temporada no Teatro BTG Pactual Hall para 5 peças inéditas",
