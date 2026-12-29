@@ -1,5 +1,5 @@
 {
- "varredura": "2026-12-28T23:51-03:00",
+ "varredura": "2026-12-29T00:12-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
@@ -50,8 +50,8 @@
    "ok": true
   },
   {
-   "nome": "Notícias do mundo 1",
-   "ok": false
+   "nome": "Alerta do Google 7",
+   "ok": true
   }
  ],
  "fichas": [
@@ -70,7 +70,9 @@
    ],
    "achado_em": "2026-12-28T23:51-03:00",
    "avisado": true,
-   "lembretes": []
+   "lembretes": [
+    1
+   ]
   },
   {
    "id": "444f60686702",
@@ -119,40 +121,6 @@
     {
      "fonte": "A Broadway é Aqui!",
      "url": "https://abroadwayeaqui.com.br/a-bela-e-a-fera-produtoras-do-musical-abrem-audicoes-em-sp-para-temporada-de-2027/"
-    }
-   ],
-   "achado_em": "2026-12-28T23:51-03:00",
-   "avisado": true,
-   "lembretes": []
-  },
-  {
-   "id": "1d978cca4c90",
-   "titulo": "Retrospectiva 2026: um ano histórico de conquistas, expansão e novos horizontes para a SP Escola Superior de Teatro",
-   "tipo": "Edital",
-   "prazo": null,
-   "certeza": "nao_informado",
-   "detalhes": [],
-   "links": [
-    {
-     "fonte": "SP Escola de Teatro",
-     "url": "https://www.spescoladeteatro.org.br/noticia/retrospectiva-2026-um-ano-historico-de-conquistas-expansao-e-novos-horizontes-para-a-sp-escola-superior-de-teatro/"
-    }
-   ],
-   "achado_em": "2026-12-28T23:51-03:00",
-   "avisado": true,
-   "lembretes": []
-  },
-  {
-   "id": "74e3a8f912da",
-   "titulo": "Ambev VOA 2026 recebe performance teatral da SP Escola Superior de Teatro em evento de encerramento",
-   "tipo": "Edital",
-   "prazo": null,
-   "certeza": "nao_informado",
-   "detalhes": [],
-   "links": [
-    {
-     "fonte": "SP Escola de Teatro",
-     "url": "https://www.spescoladeteatro.org.br/noticia/ambev-voa-2026-recebe-performance-teatral-da-sp-escola-superior-de-teatro-em-evento-de-encerramento/"
     }
    ],
    "achado_em": "2026-12-28T23:51-03:00",
