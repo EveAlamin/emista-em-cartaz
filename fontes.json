@@ -6,12 +6,27 @@
       "especializada": true
     },
     {
+      "nome": "Guia do Ator",
+      "url": "https://guiadoator.com.br/feed/"
+    },
+    {
+      "nome": "A Broadway é Aqui!",
+      "url": "https://abroadwayeaqui.com.br/feed/"
+    },
+    {
+      "nome": "SP Escola de Teatro",
+      "url": "https://www.spescoladeteatro.org.br/feed"
+    },
+    {
+      "nome": "Agenda Arte e Cultura",
+      "url": "https://www.agendartecultura.com.br/feed/"
+    },
+    {
       "nome": "Conservatório de Tatuí",
       "url": "https://www.conservatoriodetatui.org.br/feed/"
     }
   ],
   "gdelt": [
-    "(\"festival de teatro\" OR \"mostra de teatro\" OR \"artes cenicas\") inscricoes sourcelang:portuguese",
-    "(dramaturgia OR \"cenas curtas\" OR esquetes) inscricoes sourcelang:portuguese"
+    "(\"festival de teatro\" OR \"mostra de teatro\" OR \"concurso de dramaturgia\" OR \"cenas curtas\") inscricoes sourcelang:portuguese"
   ]
 }

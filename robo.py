@@ -28,6 +28,7 @@ BRASILIA = timezone(timedelta(hours=-3))
 AGORA = datetime.now(BRASILIA)
 HOJE = AGORA.date()
 LIMITE_PAGINA = 3_000_000
+VERSAO = "2"                        # mude para o robô reler tudo o que já viu
 LEMBRAR_FALTANDO = (3, 1)          # dias antes do prazo
 SEM_PUSH = {"Oficina"}             # aparece no app, mas não apita
 
@@ -81,7 +82,7 @@ def achar_prazo(texto, publicado):
     t = simples(texto)
     achadas = []
     for frase in re.split(r"(?<=[a-z0-9)])[.!?;]\s+(?=[a-z])|\s\|\s", t):
-        if not (CHAMADA.search(frase) or re.search(r"\b(?:participar|candidatar(?:-se)?)\s+ate\b", frase)):
+        if not (CHAMADA.search(frase) or re.search(r"\b(?:participar|candidatar(?:-se)?)\s+ate\b|\bprazo\b[^.]{0,30}\bate\b|\bmaterial\b[^.]{0,40}\bate\b", frase)):
             continue
         # "de 3 de novembro a 19 de fevereiro": vale a segunda data
         periodo = [montar_data(m, publicado) for m in re.finditer(r"\binscri\w+[^.]{0,60}?\bde\s+" + re.sub(r"\?P<\w+>", "?:", DATA) + r"[^.]{0,12}?\s(?:a|ate)\s+(?:o dia\s+)?" + DATA, frase)]
@@ -98,6 +99,9 @@ def achar_prazo(texto, publicado):
         return None, "nao_informado"
     unicas = list(dict.fromkeys(achadas))
     escolhida = max(unicas) if "prorrog" in t else unicas[0]
+    futuras = [d for d in unicas if d >= HOJE]
+    if escolhida < HOJE and futuras and publicado and publicado >= HOJE - timedelta(days=15):
+        escolhida = min(futuras)            # lista com vários prazos: vale o próximo, com aviso para conferir
     return escolhida, "encontrado" if len(unicas) == 1 else "conferir"
 
 
@@ -192,16 +196,23 @@ def ler_feed(nome, url, especializada=False):
         if p.netloc.endswith("google.com") and p.path == "/url":      # Alertas do Google
             q = parse_qs(p.query)
             link = (q.get("url") or q.get("q") or [""])[0]
+        dominio = urlparse(link).netloc
+        da_merda = dominio == "merda.substack.com" and "/p/" in link
         completo = e.content[0].value if e.get("content") else ""
         resumo = limpar(e.get("summary", ""))
-        yield {"titulo": limpar(e.get("title", "")), "link": link, "fonte": nome,
+        yield {"titulo": limpar(e.get("title", "")), "link": link,
+               "fonte": "Merda! Artes Cênicas" if da_merda else nome,
                "publicado": data_do_feed(e), "resumo": resumo,
-               "texto": limpar(completo) if len(completo) > 600 else "", "especializada": especializada}
+               "texto": limpar(completo) if len(completo) > 600 else "", "especializada": especializada or da_merda}
 
 
 def ler_gdelt(consulta):
-    r = http.get("https://api.gdeltproject.org/api/v2/doc/doc", timeout=(10, 30), params={
-        "query": consulta, "mode": "artlist", "format": "json", "timespan": "3d", "maxrecords": 75, "sort": "datedesc"})
+    for tentativa in range(3):
+        r = http.get("https://api.gdeltproject.org/api/v2/doc/doc", timeout=(15, 90), params={
+            "query": consulta, "mode": "artlist", "format": "json", "timespan": "3d", "maxrecords": 75, "sort": "datedesc"})
+        if r.status_code != 429:
+            break
+        time.sleep(20 * (tentativa + 1))   # pediu para esperar: esperamos
     r.raise_for_status()
     for a in r.json().get("articles", []):
         d = a.get("seendate", "")[:8]
@@ -225,22 +236,28 @@ def fontes():
 
 
 # ---------- fichas ----------
+class Descarte(Exception):
+    """A notícia não serve; o texto explica por quê."""
+
+
+
 def analisar(c):
-    """Transforma uma notícia em ficha. Devolve None se não servir."""
+    """Transforma uma notícia em ficha. Levanta Descarte se não servir."""
     if not c["titulo"] or not c["link"].startswith(("http://", "https://")) or FORA.search(simples(c["titulo"])):
-        return None
+        raise Descarte("não é chamada aberta")
     texto, publicado = c["texto"], c["publicado"]
     if not texto:
         if not (TEATRO.search(simples(c["titulo"] + " " + c["resumo"])) or CHAMADA.search(simples(c["titulo"]))):
-            return None
+            raise Descarte("não fala de teatro")
         try:
             texto, na_pagina = ler_pagina(c["link"])
             publicado = na_pagina or publicado
         except (requests.RequestException, ValueError) as erro:
+            c["nao_abriu"] = True
             print(f"  não abri {urlparse(c['link']).netloc}: {type(erro).__name__}")
     completo = f"{c['titulo']} . {c['resumo']} . {texto}"
     if not interessa(c["titulo"], f"{c['resumo']} . {texto}"):
-        return None
+        raise Descarte("não fala de teatro com inscrição")
 
     prazo, certeza = None, "nao_informado"
     if c["especializada"]:                                  # a newsletter põe o prazo no subtítulo
@@ -250,9 +267,9 @@ def analisar(c):
     if not prazo:
         prazo, certeza = achar_prazo(completo, publicado)
     if prazo and (prazo < HOJE or prazo > HOJE + timedelta(days=400)):
-        return None
+        raise Descarte(f"prazo {prazo:%d/%m/%Y}")
     if not prazo and (not publicado or publicado < HOJE - timedelta(days=30)):
-        return None                                         # notícia velha e sem prazo
+        raise Descarte("antiga e sem prazo")
 
     t = simples(completo)
     detalhes = []
@@ -387,17 +404,23 @@ def main():
             candidatas = list(ler())
             situacao.append({"nome": nome, "ok": True})
         except Exception as erro:       # uma fonte fora do ar não derruba as outras
-            print(f"[falhou] {nome}: {type(erro).__name__}")
+            codigo = getattr(getattr(erro, "response", None), "status_code", "")
+            print(f"[falhou] {nome}: {type(erro).__name__} {codigo}")
             situacao.append({"nome": nome, "ok": False})
             continue
         aproveitadas = 0
         for c in candidatas:
-            marca = hashlib.sha256(c["link"].encode()).hexdigest()[:16]
+            marca = hashlib.sha256((VERSAO + c["link"]).encode()).hexdigest()[:16]
             if marca in vistos:
                 continue
             vistos[marca] = HOJE.isoformat()
             try:
                 nova = analisar(c)
+            except Descarte as motivo:
+                print(f"  - fora ({motivo}): {c['titulo'][:90]}")
+                if c.get("nao_abriu"):
+                    vistos.pop(marca, None)     # tenta abrir de novo na próxima
+                continue
             except Exception as erro:
                 print(f"  não entendi uma página: {type(erro).__name__}")
                 continue
