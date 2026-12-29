@@ -1,6 +1,47 @@
 {
- "varredura": "2026-12-28T20:29-03:00",
- "fontes": [],
+ "varredura": "2026-12-28T23:42-03:00",
+ "fontes": [
+  {
+   "nome": "Merda! Artes Cênicas",
+   "ok": false
+  },
+  {
+   "nome": "Conservatório de Tatuí",
+   "ok": true
+  },
+  {
+   "nome": "Alerta do Google 1",
+   "ok": true
+  },
+  {
+   "nome": "Alerta do Google 2",
+   "ok": true
+  },
+  {
+   "nome": "Alerta do Google 3",
+   "ok": true
+  },
+  {
+   "nome": "Alerta do Google 4",
+   "ok": true
+  },
+  {
+   "nome": "Alerta do Google 5",
+   "ok": true
+  },
+  {
+   "nome": "Alerta do Google 6",
+   "ok": true
+  },
+  {
+   "nome": "Notícias do mundo 1",
+   "ok": false
+  },
+  {
+   "nome": "Notícias do mundo 2",
+   "ok": false
+  }
+ ],
  "fichas": [
   {
    "id": "festeju2027",
@@ -23,7 +64,7 @@
     }
    ],
    "achado_em": "2026-12-28T20:29-03:00",
-   "avisado": false,
+   "avisado": true,
    "lembretes": []
   },
   {
@@ -42,7 +83,7 @@
     }
    ],
    "achado_em": "2026-12-28T20:29-03:00",
-   "avisado": false,
+   "avisado": true,
    "lembretes": []
   },
   {
@@ -65,7 +106,7 @@
     }
    ],
    "achado_em": "2026-12-28T20:29-03:00",
-   "avisado": false,
+   "avisado": true,
    "lembretes": []
   },
   {
@@ -84,7 +125,7 @@
     }
    ],
    "achado_em": "2026-12-28T20:29-03:00",
-   "avisado": false,
+   "avisado": true,
    "lembretes": []
   }
  ]
