@@ -1,5 +1,5 @@
 {
- "varredura": "2026-12-30T17:58-03:00",
+ "varredura": "2026-12-30T18:15-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
@@ -39,6 +39,14 @@
   },
   {
    "nome": "Concursos nacionais",
+   "ok": true
+  },
+  {
+   "nome": "Concursos abertos em Minas",
+   "ok": true
+  },
+  {
+   "nome": "Concursos nacionais abertos",
    "ok": true
   },
   {
@@ -95,6 +103,1317 @@
   }
  ],
  "fichas": [
+  {
+   "id": "1262980baa24",
+   "titulo": "Concurso EPAMIG (Minas Gerais): edital e inscrições",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/30/concurso-epamig-minas-gerais-edital-e-inscricoes/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "32ede3e78006",
+   "titulo": "Processo seletivo Agência Peixe Vivo: inscrições para 42 vagas",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": "2027-03-07",
+   "lugares": [
+    "br",
+    "mg"
+   ],
+   "onde": "Nacional",
+   "detalhes": [
+    "Processo seletivo",
+    "42 vagas",
+    "Até R$ 10.312",
+    "Nível médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/2026/12/22/processo-seletivo-agencia-peixe-vivo-inscricoes-para-42-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "f3a170300f5a",
+   "titulo": "Concurso Câmara de Cachoeira de Minas (MG) abre vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-02-18",
+   "certeza": "encontrado",
+   "abre": "2027-01-18",
+   "prova": "2027-03-07",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Até R$ 2.514",
+    "Nível fundamental, médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/11/26/concurso-camara-de-cachoeira-de-minas-mg-anuncia-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "0ad640423b18",
+   "titulo": "Câmara de Cachoeira de Minas, MG, publica edital de seletivo",
+   "tipo": "Concurso",
+   "prazo": "2027-02-18",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Até R$ 3.574",
+    "Nível superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/11/26/camara-de-cachoeira-de-minas-mg-publica-edital-de-seletivo/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "74a7d010cc16",
+   "titulo": "Concurso Câmara de Coronel Xavier Chaves (MG) remunera até R$ 3,5 mil",
+   "tipo": "Concurso",
+   "prazo": "2027-02-04",
+   "certeza": "encontrado",
+   "abre": "2027-01-06",
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Até R$ 3.569",
+    "Nível médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/10/28/concurso-camara-de-coronel-xavier-chaves-mg-remunera-ate-r-35-mil/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "48735976e183",
+   "titulo": "Concurso Câmara de Curral de Dentro (MG) abre vagas em edital",
+   "tipo": "Concurso",
+   "prazo": "2027-01-30",
+   "certeza": "encontrado",
+   "abre": "2026-12-31",
+   "prova": "2027-03-07",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Até R$ 2.500",
+    "Nível médio"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/10/21/concurso-camara-de-curral-de-dentro-mg-abre-vagas-em-edital/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "d0e582b63694",
+   "titulo": "Concurso da Câmara de Itamonte (MG) oferece vagas efetivas",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Até R$ 4.000",
+    "Nível fundamental, médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/01/concurso-da-camara-de-itamonte-mg-oferece-vagas-efetivas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "3ea67f48db1f",
+   "titulo": "Concurso Câmara de Juvenília, Minas Gerais: Edital e inscrição",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": "2027-06-06",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "2 vagas",
+    "Até R$ 1.900",
+    "Nível fundamental, médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/23/concurso-camara-de-juvenilia-minas-gerais-edital-e-inscricao/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "d9df6e7ca857",
+   "titulo": "Concurso Câmara de Pedra do Indaiá, em MG, tem edital publicado",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Até R$ 3.845",
+    "Nível fundamental, médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/10/concurso-camara-de-pedra-do-indaia-em-mg-tem-edital-publicado/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "4ceb5d61ba9b",
+   "titulo": "Concurso Câmara de Santa Rita do Sapucaí (MG) oferta iniciais de até R$ 4,8 mil",
+   "tipo": "Concurso",
+   "prazo": "2027-01-26",
+   "certeza": "encontrado",
+   "abre": "2026-12-28",
+   "prova": "2027-02-28",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "12 vagas",
+    "Até R$ 4.800",
+    "Nível fundamental, médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/10/26/concurso-camara-de-santa-rita-do-sapucai-mg-oferta-iniciais-de-ate-r-48-mil/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "0b96c3a01d91",
+   "titulo": "Concurso Câmara de São José do Alegre MG tem edital publicado",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": "2027-01-24",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Nível superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/11/16/concurso-camara-de-sao-jose-do-alegre-mg-tem-edital-publicado/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "7514f2842370",
+   "titulo": "Concurso Câmara de Serranos (MG) promove edital para vagas de níveis médio e superior",
+   "tipo": "Concurso",
+   "prazo": "2027-01-04",
+   "certeza": "encontrado",
+   "abre": "2026-12-01",
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Até R$ 3.281",
+    "Nível médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/09/30/concurso-camara-de-serranos-mg-promove-edital-para-vagas-de-niveis-medio-e-superior/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "cb895dda7262",
+   "titulo": "Concurso Guarda Civil de Cláudio (MG): edital com 10 vagas",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "10 vagas",
+    "Até R$ 2.073",
+    "Nível médio"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/02/concurso-guarda-civil-de-claudio-mg-edital-com-10-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "ba3b17bf4661",
+   "titulo": "Concurso Guarda Civil de Leopoldina MG: edital e inscrições",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": "2027-03-21",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Até R$ 2.467",
+    "Nível médio"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/11/27/concurso-guarda-civil-de-leopoldina-mg-edital-e-inscricoes/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "4dda6290d92e",
+   "titulo": "Concurso HOB MG tem edital publicado com 45 vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-05-12",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "45 vagas",
+    "Até R$ 13.221",
+    "Nível superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/18/concurso-hob-mg-edital-publicado-abre-45-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "24a0711433b2",
+   "titulo": "Concurso IF Sudeste MG tem edital divulgado com 28 vagas",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": "2027-03-21",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "28 vagas",
+    "Até R$ 5.215",
+    "Nível médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/09/concurso-if-sudeste-mg-publica-processo-seletivo-com-28-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "4a25a40dad41",
+   "titulo": "IFMG, em Minas Gerais, lança processo seletivo",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/15/ifmg-em-minas-gerais-lanca-processo-seletivo/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "cbd10a1c2971",
+   "titulo": "Concurso de Cambuí, em Minas Gerais: Prefeitura abre edital",
+   "tipo": "Concurso",
+   "prazo": "2027-03-08",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Até R$ 7.885",
+    "Nível superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/04/concurso-de-cambui-em-minas-gerais-prefeitura-abre-edital/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "38d5c81d6827",
+   "titulo": "Concurso Prefeitura de Campo do Meio (MG): 226 vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-03-23",
+   "certeza": "encontrado",
+   "abre": "2027-02-23",
+   "prova": "2027-04-25",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "226 vagas",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/22/concurso-prefeitura-de-campo-do-meio-mg-226-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "9844eca54563",
+   "titulo": "Concurso Prefeitura de Caparaó (MG) tem 87 vagas em novo edital",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "87 vagas",
+    "Até R$ 5.693",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/22/concurso-prefeitura-de-caparao-mg-tem-87-vagas-em-novo-edital/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "4af324427d10",
+   "titulo": "Concurso Prefeitura de Cláudio (MG) abre edital com 35 vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-01-04",
+   "certeza": "encontrado",
+   "abre": "2026-12-14",
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "35 vagas",
+    "Até R$ 4.749",
+    "Nível fundamental"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/05/28/concurso-prefeitura-de-claudio-mg-abre-edital-com-35-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "cb42d613e905",
+   "titulo": "Concurso Prefeitura de Cláudio (MG) abre 124 vagas",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "124 vagas",
+    "Até R$ 20.743",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/02/concurso-prefeitura-de-claudio-mg-abre-124-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "ad0eab2444f2",
+   "titulo": "Em Coroaci, MG, Prefeitura divulga edital com 19 vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-02-23",
+   "certeza": "encontrado",
+   "abre": "2027-01-25",
+   "prova": "2027-03-28",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "19 vagas",
+    "Até R$ 3.242",
+    "Nível médio"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/11/25/em-coroaci-mg-prefeitura-divulga-edital-com-19-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "3409e5f364d4",
+   "titulo": "Concurso Prefeitura de Extrema (MG): edital abre 474 vagas",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": "2027-04-18",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "474 vagas",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/09/concurso-prefeitura-de-extrema-mg-edital-abre-474-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "4a48a64e952e",
+   "titulo": "Prefeitura de Ferros, Minas Gerais, lança editais de seletivo",
+   "tipo": "Concurso",
+   "prazo": "2026-12-30",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Até R$ 2.568",
+    "Nível fundamental"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/22/prefeitura-de-ferros-minas-gerais-lanca-editais-de-seletivo/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "145f3e297465",
+   "titulo": "Prefeitura de Itanhandu (MG) divulga seleção para Professor por meio da PND",
+   "tipo": "Concurso",
+   "prazo": "2027-01-22",
+   "certeza": "encontrado",
+   "abre": "2027-01-04",
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Até R$ 3.368",
+    "Nível fundamental, médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/08/13/prefeitura-de-itanhandu-mg-divulga-selecao-para-professor-por-meio-da-pnd/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "07b8592c2636",
+   "titulo": "Concurso Prefeitura de Itueta (MG) oferta 79 vagas em edital",
+   "tipo": "Concurso",
+   "prazo": "2027-02-25",
+   "certeza": "encontrado",
+   "abre": "2027-01-25",
+   "prova": "2027-03-28",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "79 vagas",
+    "Até R$ 3.751",
+    "Nível fundamental e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/11/09/concurso-prefeitura-de-itueta-mg-oferta-79-vagas-em-edital/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "14679ab4eeaf",
+   "titulo": "Concurso Prefeitura de Lagoa Santa (MG) divulga edital com 79 vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-01-18",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": "2027-02-21",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "79 vagas",
+    "Até R$ 8.861",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/10/02/concurso-prefeitura-de-lagoa-santa-mg-divulga-edital-com-79-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "ce691e58b9b5",
+   "titulo": "Concurso Prefeitura de Luislândia (MG) 2027 abre mais de 80 vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-01-06",
+   "certeza": "encontrado",
+   "abre": "2026-12-10",
+   "prova": "2027-01-31",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "80 vagas",
+    "Até R$ 10.000",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/10/02/concurso-prefeitura-de-luislandia-mg-2027-abre-mais-de-80-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "99afd5a4787f",
+   "titulo": "Concurso Prefeitura de Nova Ponte, em MG, abre 89 vagas para professores",
+   "tipo": "Concurso",
+   "prazo": "2027-02-21",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "89 vagas",
+    "Até R$ 2.863",
+    "Nível superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/11/19/concurso-prefeitura-de-nova-ponte-em-mg-abre-89-vagas-para-professores/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "759700ff0916",
+   "titulo": "MG: Prefeitura de Olímpio Noronha abre vagas em seletivo da Saúde",
+   "tipo": "Concurso",
+   "prazo": "2027-02-18",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Até R$ 3.242",
+    "Nível médio"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/11/13/mg-prefeitura-de-olimpio-noronha-abre-vagas-em-seletivo-da-saude/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "364e95e9f38f",
+   "titulo": "Prefeitura de Ouro Branco (MG) abre 72 vagas em seletivo",
+   "tipo": "Concurso",
+   "prazo": "2026-12-30",
+   "certeza": "encontrado",
+   "abre": "2026-12-23",
+   "prova": "2027-01-10",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "72 vagas",
+    "Nível fundamental, médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/23/prefeitura-de-ouro-branco-mg-abre-72-vagas-em-seletivo/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "9598c8e3206f",
+   "titulo": "Concurso Prefeitura de Passa-Quatro (MG) abre mais de 100 vagas",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": "2027-04-11",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "100 vagas",
+    "Até R$ 16.525",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/04/concurso-prefeitura-de-passa-quatro-mg-abre-mais-de-100-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "e1f1444b95ea",
+   "titulo": "Concurso Câmara de Pedra do Indaiá, MG, abre novas vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-03-23",
+   "certeza": "encontrado",
+   "abre": "2027-02-22",
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Até R$ 2.243",
+    "Nível fundamental e médio"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/02/concurso-camara-de-pedra-do-indaia-mg-abre-novas-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "8ff0f55f1c56",
+   "titulo": "Processo seletivo Prefeitura de Pequi MG tem edital divulgado",
+   "tipo": "Concurso",
+   "prazo": "2027-01-07",
+   "certeza": "encontrado",
+   "abre": "2027-01-06",
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "37 vagas",
+    "Até R$ 3.078",
+    "Nível fundamental, médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/14/processo-seletivo-prefeitura-de-pequi-mg-tem-edital-divulgado/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "68eaa8878a05",
+   "titulo": "Concurso Prefeitura de Periquito MG: 160 vagas em edital",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": "2027-04-25",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "160 vagas",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/21/concurso-prefeitura-de-periquito-mg-160-vagas-em-edital/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "c137ee4001a4",
+   "titulo": "Prefeitura de Piedade do Rio Grande MG abre vagas em edital",
+   "tipo": "Concurso",
+   "prazo": "2027-02-10",
+   "certeza": "encontrado",
+   "abre": "2027-01-27",
+   "prova": "2027-03-07",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "6 vagas",
+    "Até R$ 3.242",
+    "Nível médio"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/11/25/prefeitura-de-piedade-do-rio-grande-mg-abre-vagas-em-edital/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "0285a14d152b",
+   "titulo": "Prefeitura de Recreio, MG, anuncia processo seletivo",
+   "tipo": "Concurso",
+   "prazo": "2027-01-15",
+   "certeza": "encontrado",
+   "abre": "2027-01-11",
+   "prova": "2027-01-26",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Até R$ 4.006",
+    "Nível fundamental e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/16/prefeitura-de-recreio-mg-anuncia-processo-seletivo/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "6a28313e51ce",
+   "titulo": "Prefeitura de Salto da Divisa (MG) abre 21 vagas para agentes de nível médio",
+   "tipo": "Concurso",
+   "prazo": "2027-01-04",
+   "certeza": "encontrado",
+   "abre": "2026-12-01",
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "21 vagas",
+    "Até R$ 3.424",
+    "Nível médio"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/09/30/prefeitura-de-salto-da-divisa-mg-abre-21-vagas-para-agentes-de-nivel-medio/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "149af9ecdb64",
+   "titulo": "Concurso Prefeitura de Santa Bárbara do Tugúrio MG: 38 vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-03-23",
+   "certeza": "encontrado",
+   "abre": "2027-02-22",
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "38 vagas",
+    "Nível fundamental, médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/23/concurso-prefeitura-de-santa-barbara-do-tugurio-mg-38-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "7e3f974c1d4f",
+   "titulo": "Concurso Santa Luzia (MG) 2027 abre mais de 450 vagas de até 8,6 mil mensais",
+   "tipo": "Concurso",
+   "prazo": "2027-01-15",
+   "certeza": "encontrado",
+   "abre": "2026-12-17",
+   "prova": "2027-03-14",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "450 vagas",
+    "Até R$ 8.629",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/09/30/concurso-santa-luzia-mg-2027-abre-mais-de-450-vagas-de-ate-86-mil-mensais/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "d7d59ede68a6",
+   "titulo": "Concurso Prefeitura de Santa Rita de Jacutinga (MG) abre 73 vagas em edital",
+   "tipo": "Concurso",
+   "prazo": "2027-01-20",
+   "certeza": "encontrado",
+   "abre": "2026-12-22",
+   "prova": "2027-02-14",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "73 vagas",
+    "Até R$ 10.208",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/10/22/concurso-prefeitura-de-santa-rita-de-jacutinga-mg-abre-73-vagas-em-edital/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "e92a607c6be9",
+   "titulo": "Concurso Prefeitura de Santana dos Montes MG paga salários de até R$ 20,4 mil",
+   "tipo": "Concurso",
+   "prazo": "2027-01-21",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "43 vagas",
+    "Até R$ 20.418",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/10/20/concurso-prefeitura-de-santana-dos-montes-mg-paga-salarios-de-ate-r-204-mil/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "467515955668",
+   "titulo": "Concurso Prefeitura de São José do Divino (MG) abre 64 vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-02-10",
+   "certeza": "encontrado",
+   "abre": "2027-01-11",
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "64 vagas",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/11/04/concurso-prefeitura-de-sao-jose-do-divino-mg-abre-64-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "0e17c713d4c6",
+   "titulo": "Prefeitura de São José do Divino MG lança seletivo com 18 vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-01-14",
+   "certeza": "encontrado",
+   "abre": "2026-12-21",
+   "prova": "2027-02-14",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "18 vagas",
+    "Até R$ 2.991",
+    "Nível médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/11/30/prefeitura-de-sao-jose-do-divino-mg-lanca-edital-com-18-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "67416c9f9d6f",
+   "titulo": "Prefeitura de São Romão MG lança edital para ACS e ACE de até R$ 3,2 mil",
+   "tipo": "Concurso",
+   "prazo": "2026-12-30",
+   "certeza": "encontrado",
+   "abre": "2026-11-30",
+   "prova": "2027-01-31",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Até R$ 3.242",
+    "Nível médio"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/09/29/prefeitura-de-sao-romao-mg-lanca-edital-para-acs-e-ace-de-ate-r-32-mil/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "0f4af4a7ca55",
+   "titulo": "Prefeitura de Tocos do Moji (MG) anuncia seleção de nível médio",
+   "tipo": "Concurso",
+   "prazo": "2026-12-30",
+   "certeza": "encontrado",
+   "abre": "2026-11-30",
+   "prova": "2027-01-17",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Até R$ 3.242",
+    "Nível médio"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/09/29/prefeitura-de-tocos-do-moji-mg-anuncia-selecao-de-nivel-medio/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "8c25d18774c5",
+   "titulo": "Prefeitura de Virgem da Lapa MG abre 112 vagas em seletivo",
+   "tipo": "Concurso",
+   "prazo": "2027-01-12",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": "2027-01-24",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "112 vagas",
+    "Até R$ 5.131",
+    "Nível fundamental, médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos abertos em Minas",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/22/prefeitura-de-virgem-da-lapa-mg-abre-112-vagas-em-seletivo/"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "247a33494965",
+   "titulo": "Concurso Defensoria do Amazonas: inscrições e salários de R$ 8 mil | G1",
+   "tipo": "Concurso",
+   "prazo": "2027-01-04",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg",
+    "uberlandia"
+   ],
+   "onde": "Uberlândia, MG",
+   "detalhes": [
+    "Até R$ 8.000",
+    "Nível médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "g1.globo.com",
+     "url": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/30/inscricoes-para-concurso-da-defensoria-do-amazonas-seguem-abertas-ate-4-de-janeiro-salarios-chegam-a-r-8-mil.ghtml"
+    }
+   ],
+   "achado_em": "2026-12-30T18:15-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
   {
    "id": "3270f3dad4ae",
    "titulo": "Canal Foco procura 30 mulheres para gravação em São Paulo – ajuda de custo de R$ 100",
@@ -237,6 +1556,10 @@
     {
      "fonte": "Concursos em Minas Gerais",
      "url": "https://concursosnobrasil.com/concursos/mg/2026/12/30/concurso-der-mg-tem-155-vagas-em-novo-edital/"
+    },
+    {
+     "fonte": "atlaspublico.com.br",
+     "url": "https://atlaspublico.com.br/estados/mg/noticias/der-mg-abre-concurso-com-155-vagas-para-fiscais-e-gestores-116128"
     }
    ],
    "achado_em": "2026-12-30T15:31-03:00",
@@ -293,27 +1616,6 @@
     }
    ],
    "achado_em": "2026-12-30T15:31-03:00",
-   "avisado": true,
-   "lembretes": []
-  },
-  {
-   "id": "1e8d6b83ced5",
-   "titulo": "BULI Extra - 4º Concurso Estudantil de Dramaturgia do Conservatório de Tatuí",
-   "lugares": [
-    "outro"
-   ],
-   "onde": "São Paulo",
-   "tipo": "Dramaturgia",
-   "prazo": null,
-   "certeza": "nao_informado",
-   "detalhes": [],
-   "links": [
-    {
-     "fonte": "conservatoriodetatui.org.br",
-     "url": "https://www.conservatoriodetatui.org.br/revista-digital/buli-extra-4o-concurso-dramaturgia/"
-    }
-   ],
-   "achado_em": "2026-12-30T03:14-03:00",
    "avisado": true,
    "lembretes": []
   },
@@ -375,9 +1677,9 @@
    "id": "99e9871387ef",
    "titulo": "Processo seletivo Câmara de Pequi (MG): edital e inscrições",
    "tipo": "Concurso",
-   "prazo": null,
-   "certeza": "nao_informado",
-   "abre": null,
+   "prazo": "2027-01-13",
+   "certeza": "encontrado",
+   "abre": "2026-12-16",
    "prova": "2027-01-17",
    "lugares": [
     "mg"
@@ -429,9 +1731,9 @@
    "id": "f50f4300cda1",
    "titulo": "Prefeitura de Mercês, Minas Gerais, oferece 25 vagas em seleção",
    "tipo": "Concurso",
-   "prazo": null,
-   "certeza": "nao_informado",
-   "abre": null,
+   "prazo": "2027-03-23",
+   "certeza": "encontrado",
+   "abre": "2027-02-22",
    "prova": "2027-04-25",
    "lugares": [
     "mg"
