@@ -14,7 +14,7 @@ import time
 import unicodedata
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, urljoin, urlparse
 from urllib.robotparser import RobotFileParser
 
 import feedparser
@@ -28,7 +28,7 @@ BRASILIA = timezone(timedelta(hours=-3))
 AGORA = datetime.now(BRASILIA)
 HOJE = AGORA.date()
 LIMITE_PAGINA = 3_000_000
-VERSAO = "6"                        # mude para o robô reler tudo o que já viu
+VERSAO = "8"                        # mude para o robô reler tudo o que já viu
 LEMBRAR_FALTANDO = (3, 1)          # dias antes do prazo
 TRABALHOS = {"Atuação", "Produção", "Concurso"}
 DIAS_VAGA = 15                      # vaga sem prazo some depois disso
@@ -248,8 +248,8 @@ def lugar(titulo, texto, etiquetas=()):
 
 # ---------- concursos públicos ----------
 ORGAO = re.compile(r"\bprefeitura\b|\bcamara\b|\buniversidade federal\b|\bufu\b|\binstituto federal\b|\bif[a-z]{2,3}\b|\bdmae\b|\btribunal\b|\bbanco\b|\bbacen\b|"
-                   r"\bcaixa\b|\bcorreios\b|\bpolicia\b|\breceita federal\b|\bministerio\b|\bsecretaria\b|\bibge\b|\binss\b|\bpetrobras\b|\bconselho\b|\bhospital\b|\bfundacao\b")
-NAO_E_PROVA = re.compile(r"\bdramaturg\w*|\bth?eatr\w*|\bliterari\w*|\bfotogra\w*|\bcultural\b|\bfantasias?\b|\bmusica\b|\bbeleza\b|\bpremio\b|\bpoesia\b|\bestagi\w*")
+                   r"\bcaixa\b|\bcorreios\b|\bpolicia\b|\breceita federal\b|\bministerio\b|\bsecretaria\b|\bibge\b|\binss\b|\bpetrobras\b|\bconselho\b|\bhospital\b|\bfundacao\b|\bdefensoria\b|\bder\b|\bdetran\b|\bcemig\b|\bcopasa\b|\bepamig\b|\bemater\b|\bufmg\b|\bassembleia\b")
+NAO_E_PROVA = re.compile(r"\bdramaturg\w*|\bth?eatr\w*|\bliterari\w*|\bfotogra\w*|\bcultural\b|\bfantasias?\b|\bmusica\b|\bbeleza\b|\bpremio\b|\bpoesia\b|\bestagi\w*|\besquetes?\b|\bmiss\b|\bcarnav\w*|\brainha\b|\bdanca\b|\bredacao\b|\bdesenhos?\b|\bcenas?\b|\bcorais\b|\bbandas?\b")
 AINDA_NAO = re.compile(r"\bprevist[oa]s?\b|\bem breve\b|\bbanca\b[^.]{0,20}(?:contratad|definid|escolh)|\b(?:contratad|definid|assinad)\w+\b|\bpode (?:ter|sair)\b|\bnovos cargos\b|\bcria \d|\btera\b|"
                        r"\bgabaritos?\b|\bsuspens\w+|\bcancelad\w+|\bconvoca\w*|\bhomolog\w+|\bapostilas?\b|\bsimulados?\b")
 
@@ -258,7 +258,7 @@ def e_concurso(c):
     t = simples(c["titulo"])
     if NAO_E_PROVA.search(t):
         return False
-    return bool(c.get("concursos") or re.search(r"\bconcurso\b|\bseletivo\b", t) and ORGAO.search(t))
+    return bool(c.get("concursos") or re.search(r"\bconcurso\b|\bseletivo\b", t) and (ORGAO.search(t) or re.search(r"\bconcurso publico\b|\bsalarios?\b|\bconcurso com \d[\d.]* vagas\b", t)))
 
 
 def datas_concurso(texto, publicado):
@@ -299,6 +299,11 @@ def datas_concurso(texto, publicado):
                 if m:
                     abre, fecha = montar_data(re.search(DATA, m[1]), publicado), montar_data(m, publicado)
                     break
+    if not fecha:                           # frases grudadas: procura só em volta da palavra "inscrição"
+        for m in re.finditer(r"\binscr[ie]\w+(?P<meio>[^.]{0,140}?)\b(?P<um>" + simples_data + r")[^.]{0,15}?\s(?:a|ate)\s+(?:o\s+)?(?:dia\s+)?" + DATA, t):
+            if not re.search(r"\bprovas?\b|\bisenc\w+|\brecursos?\b|\bresultado\b|\btitulos\b", m["meio"]) and not re.search(r"\bisenc\w+", t[max(0, m.start() - 30):m.start()]):
+                abre, fecha = montar_data(re.search(DATA, m["um"]), publicado), montar_data(m, publicado)
+                break
     if not prova:
         m = re.search(r"\bprovas?\b(?! de titulos)[^.]{0,120}?\b(?:aplicad\w+|realizad\w+|data provavel)[^.\d]{0,60}" + DATA, t)
         d = montar_data(m, publicado) if m else None
@@ -329,6 +334,11 @@ def analisar_concurso(c):
         c["nao_abriu"] = True
         print(f"  não abri {urlparse(c['link']).netloc}: {type(erro).__name__} {getattr(getattr(erro, 'response', None), 'status_code', '')}")
         texto = ""
+    if c.get("tabela") and _titulos.get(c["link"]):         # a tabela só traz o nome do órgão
+        c["titulo"] = _titulos[c["link"]]
+        t = simples(c["titulo"])
+        if AINDA_NAO.search(t) or NAO_E_PROVA.search(t):
+            raise Descarte("concurso sem edital aberto")
     completo = f"{c['titulo']} . {c['resumo']} . {texto}"
     lugares, onde = lugar(c["titulo"], f"{c['resumo']} {texto}", c.get("etiquetas", ()))
     if not {"mg", "br"} & set(lugares):
@@ -336,7 +346,7 @@ def analisar_concurso(c):
     abre, prazo, prova = datas_concurso(completo, c["publicado"])
     if prazo and (prazo < HOJE or prazo > HOJE + timedelta(days=400)):
         raise Descarte(f"inscrição até {prazo:%d/%m/%Y}")
-    if not prazo and (not c["publicado"] or c["publicado"] < HOJE - timedelta(days=DIAS_VAGA)):
+    if not prazo and (not c["publicado"] or c["publicado"] < HOJE - timedelta(days=45 if c.get("tabela") else DIAS_VAGA)):
         raise Descarte("concurso antigo e sem prazo")
     sem = simples(completo)
     seletivo = "concurso" not in t
@@ -361,6 +371,7 @@ def analisar_concurso(c):
 
 # ---------- internet ----------
 _robots = {}
+_titulos = {}
 
 
 def baixar(url, tipo=None):
@@ -405,11 +416,37 @@ def ler_pagina(url):
     if m:
         publicado = date(*map(int, m.groups()))
     descricao = meta(property="og:description") or meta(name="description")
+    titulo = s.find("h1")
+    if titulo:
+        _titulos[url] = limpar(str(titulo))
     for lixo in s(["script", "style", "nav", "footer", "aside", "header", "form", "noscript"]):
         lixo.decompose()
     corpo = s.find("article") or s.find("main") or s.body or s
     texto = " . ".join(p for p in (limpar(str(e)) for e in corpo.find_all(["h1", "h2", "h3", "p", "li"])) if p)
     return (descricao + " . " + texto)[:20000], publicado
+
+
+def ler_tabela(nome, url):
+    """Página com a tabela de concursos abertos: pega também os que são antigos e ainda aceitam inscrição."""
+    if not permitido(url):
+        raise ValueError("o site não permite")
+    s = BeautifulSoup(baixar(url, "html"), "html.parser")
+    achados = {}
+    for linha in s.select("table tr") or s.find_all("li"):
+        if re.search(r"\bprevisto\b", simples(linha.get_text(" "))):
+            continue
+        for a in linha.find_all("a", href=True):
+            link = urljoin(url, a["href"]).replace("://www.", "://").split("#")[0]
+            if urlparse(link).netloc == urlparse(url).netloc.removeprefix("www.") and re.search(r"/20\d\d/\d\d/\d\d/|/concurso-[a-z]", link):
+                achados.setdefault(link, limpar(a.get_text(" ")) or limpar(linha.get_text(" ")))
+    if not achados:
+        raise ValueError("não achei a tabela")
+    for link, orgao in achados.items():
+        m = re.search(r"/(20\d\d)/(\d\d)/(\d\d)/", link)
+        em_minas = "/mg/" in urlparse(link).path
+        yield {"titulo": ("Processo seletivo " if "seletivo" in link else "Concurso ") + orgao, "link": link, "fonte": nome, "tabela": True,
+               "publicado": date(*map(int, m.groups())) if m else HOJE, "resumo": "", "texto": "", "especializada": False,
+               "etiquetas": ["Minas Gerais"] if em_minas else ["Brasil", "Minas Gerais"], "concursos": True}
 
 
 def data_do_feed(e):
@@ -433,7 +470,7 @@ def ler_feed(nome, url, especializada=False, concursos=False):
         resumo = limpar(e.get("summary", ""))
         titulo = limpar(e.get("title", ""))
         if nome == "Alerta do Google":
-            titulo = re.sub(r"\s+[-|–]\s+[^-|–]{2,35}$", "", titulo)
+            titulo = re.sub(r"\s+[-|–]\s+[^-|–\d]*(?:G1|GP1|R7)?[^-|–\d]{0,35}$", "", titulo)
         yield {"titulo": titulo, "link": link,
                "fonte": "Merda! Artes Cênicas" if da_merda else nome,
                "publicado": data_do_feed(e), "resumo": resumo, "etiquetas": [x.get("term") or "" for x in e.get("tags", [])],
@@ -459,6 +496,8 @@ def fontes():
     cfg = json.loads((PASTA / "fontes.json").read_text(encoding="utf-8"))
     for f in cfg["feeds"]:
         yield f["nome"], lambda f=f: ler_feed(f["nome"], f["url"], f.get("especializada", False), f.get("concursos", False))
+    for f in cfg.get("tabelas", []):
+        yield f["nome"], lambda f=f: ler_tabela(f["nome"], f["url"])
     for i, url in enumerate(re.findall(r"https?://\S+", os.environ.get("ALERTAS", "")), 1):
         yield f"Alerta do Google {i}", lambda url=url: ler_feed("Alerta do Google", url)
     for i, q in enumerate(cfg["gdelt"], 1):
@@ -555,6 +594,12 @@ def mesmo_evento(nova, velha):
         return nova["tipo"] == velha["tipo"] and len(x & y) >= 0.7 * len(x | y) and (nova["prazo"] == velha["prazo"] or not nova["prazo"] or not velha["prazo"])
     if (nova["tipo"] == "Concurso") != (velha["tipo"] == "Concurso"):
         return False
+    if nova["tipo"] == "Concurso":
+        # Câmara e Prefeitura da mesma cidade são seleções diferentes; o mesmo site não publica duas vezes
+        site = lambda f: {urlparse(l["url"]).netloc.removeprefix("www.") for l in f["links"]}
+        orgao = lambda f: set(re.findall(r"\bcamara\b|\bprefeitura\b|\bguarda\b|\bhospital\b", simples(f["titulo"])))
+        if site(nova) & site(velha) or orgao(nova) and orgao(velha) and orgao(nova) != orgao(velha):
+            return False
     a, b = nomes(nova["titulo"]), nomes(velha["titulo"])
     comuns = a & b
     parecido = bool(comuns) and len(comuns) >= 0.6 * min(len(a), len(b))

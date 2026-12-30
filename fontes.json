@@ -44,5 +44,15 @@
       "concursos": true
     }
   ],
-  "gdelt": []
+  "gdelt": [],
+  "tabelas": [
+    {
+      "nome": "Concursos abertos em Minas",
+      "url": "https://www.concursosnobrasil.com/concursos/mg/"
+    },
+    {
+      "nome": "Concursos nacionais abertos",
+      "url": "https://www.concursosnobrasil.com/concursos/br/"
+    }
+  ]
 }
