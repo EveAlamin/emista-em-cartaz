@@ -1,5 +1,5 @@
 {
- "varredura": "2026-12-30T03:14-03:00",
+ "varredura": "2026-12-30T15:31-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
@@ -95,6 +95,203 @@
   }
  ],
  "fichas": [
+  {
+   "id": "b649c861641e",
+   "titulo": "Concurso Câmara de Ferros, Minas Gerais, tem edital publicado",
+   "tipo": "Concurso",
+   "prazo": "2027-04-07",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Até R$ 4.302",
+    "Nível fundamental, médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/30/concurso-camara-de-ferros-minas-gerais-tem-edital-publicado/"
+    }
+   ],
+   "achado_em": "2026-12-30T15:31-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "4f44ff99dccb",
+   "titulo": "Prefeitura de Luz, MG, lança edital de processo seletivo",
+   "tipo": "Concurso",
+   "prazo": "2027-01-15",
+   "certeza": "encontrado",
+   "abre": "2027-01-12",
+   "prova": "2027-01-24",
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Até R$ 7.794",
+    "Nível superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/30/prefeitura-de-luz-mg-lanca-edital-de-processo-seletivo/"
+    }
+   ],
+   "achado_em": "2026-12-30T15:31-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "f163b70bd2aa",
+   "titulo": "Concurso DER (MG) tem 155 vagas em novo edital",
+   "tipo": "Concurso",
+   "prazo": "2027-03-30",
+   "certeza": "encontrado",
+   "abre": "2027-03-01",
+   "prova": null,
+   "lugares": [
+    "mg",
+    "uberlandia"
+   ],
+   "onde": "Uberlândia, MG",
+   "detalhes": [
+    "155 vagas",
+    "Até R$ 2.782",
+    "Nível médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/30/concurso-der-mg-tem-155-vagas-em-novo-edital/"
+    }
+   ],
+   "achado_em": "2026-12-30T15:31-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "d5b02f2978a2",
+   "titulo": "Concurso UFMG: anunciadas mais de 100 vagas em edital",
+   "tipo": "Concurso",
+   "prazo": "2027-04-01",
+   "certeza": "encontrado",
+   "abre": "2027-03-01",
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "100 vagas",
+    "Nível médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/30/concurso-ufmg-anunciadas-mais-de-100-vagas-em-edital/"
+    }
+   ],
+   "achado_em": "2026-12-30T15:31-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "a8c95320b86e",
+   "titulo": "O teatro volta ao palco mais antigo do RS: Satolep em Cena estreia em janeiro em Pelotas",
+   "lugares": [
+    "outro"
+   ],
+   "onde": "Rio Grande do Sul",
+   "tipo": "Festival",
+   "prazo": "2027-12-08",
+   "certeza": "encontrado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "brasildefato.com.br",
+     "url": "https://www.brasildefato.com.br/2026/12/30/o-teatro-volta-ao-palco-mais-antigo-do-rs-satolep-em-cena-estreia-em-janeiro-em-pelotas/"
+    }
+   ],
+   "achado_em": "2026-12-30T15:31-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "4d45dfd3fc96",
+   "titulo": "Piauí abre edital de incentivo cultural com R$ 7,5 milhões em renúncia fiscal - O Fluminense",
+   "lugares": [
+    "outro"
+   ],
+   "onde": "Piauí",
+   "tipo": "Edital",
+   "prazo": "2027-04-30",
+   "certeza": "conferir",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "ofluminense.com.br",
+     "url": "https://ofluminense.com.br/piaui-siec-edital-projetos-livres-2027-75-milhoes-inscricoes/"
+    }
+   ],
+   "achado_em": "2026-12-30T15:31-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "65e99eae97ce",
+   "titulo": "Edital oferece R$ 7,5 milhões para projetos culturais no Piauí; veja como participar",
+   "lugares": [
+    "outro"
+   ],
+   "onde": "Piauí",
+   "tipo": "Edital",
+   "prazo": "2027-04-30",
+   "certeza": "encontrado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "portalodia.com",
+     "url": "https://portalodia.com/noticias/geral/edital-oferece-r-75-milhoes-para-projetos-culturais-no-piaui-veja-como-participar-600005459.html"
+    }
+   ],
+   "achado_em": "2026-12-30T15:31-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "f0b35c7b702d",
+   "titulo": "UFU abre concurso com salários de até R$ 13,7 mil - G1",
+   "tipo": "Concurso",
+   "prazo": "2027-01-28",
+   "certeza": "encontrado",
+   "abre": "2027-01-14",
+   "prova": null,
+   "lugares": [
+    "mg",
+    "uberlandia"
+   ],
+   "onde": "Uberlândia, MG",
+   "detalhes": [
+    "23 vagas",
+    "Até R$ 13.754"
+   ],
+   "links": [
+    {
+     "fonte": "g1.globo.com",
+     "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/29/ufu-abre-concurso-com-salarios-de-ate-r-137-mil.ghtml"
+    }
+   ],
+   "achado_em": "2026-12-30T15:31-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
   {
    "id": "837767cadb82",
    "titulo": "Intensivo de Verão de Commedia dell’Arte, com Daniel Granieri, abre inscrições no Espaço Parlapatões",
