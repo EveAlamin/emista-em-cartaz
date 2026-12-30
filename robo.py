@@ -28,7 +28,7 @@ BRASILIA = timezone(timedelta(hours=-3))
 AGORA = datetime.now(BRASILIA)
 HOJE = AGORA.date()
 LIMITE_PAGINA = 3_000_000
-VERSAO = "5"                        # mude para o robô reler tudo o que já viu
+VERSAO = "6"                        # mude para o robô reler tudo o que já viu
 LEMBRAR_FALTANDO = (3, 1)          # dias antes do prazo
 TRABALHOS = {"Atuação", "Produção", "Concurso"}
 DIAS_VAGA = 15                      # vaga sem prazo some depois disso
@@ -44,18 +44,18 @@ CHAMADA = re.compile(r"\binscri\w+|\binscrev\w+|\bchamamento\b|\bconvocatoria\b|
 # Sem prazo, só entra se o próprio título disser que é uma chamada.
 TITULO_DE_CHAMADA = re.compile(CHAMADA.pattern + r"|\bedita(?:l|is)\b|\bselecao\b|\bseleciona\w*|\bvagas?\b|\bconcurso\b|\bcursos?\b|\boficinas?\b|\bresidencias?\b")
 FORA = re.compile(
-    r"\bingressos?\b|\bresultados?\b|\bselecionou\b|\bcontempl(?:ou|ad[oa]s?)\b|\bpremiou\b|\bselecionad[oa]s\b|\bvencedor\w*|\bsortead[oa]s\b|\baprovad[oa]s\b|\bclassificad[oa]s\b|\bhabilitad[oa]s\b|"
+    r"\bingressos?\b|\bresultados?\b|\bselecionou\b|\bcontempl(?:ou|ad[oa]s?)\b|\bpremiou\b|\btoadas?\b|\bselecionad[oa]s\b|\bvencedor\w*|\bsortead[oa]s\b|\baprovad[oa]s\b|\bclassificad[oa]s\b|\bhabilitad[oa]s\b|"
     r"\binscricoes encerradas\b|\bencerra(?:m|ram)? (?:as )?inscricoes\b|\bjurados?\b")
 TELA = re.compile(r"\bcinema\b|\baudiovisual\b")          # só entra se for vaga
 _ATUA = r"\bfigura(?:cao|ntes?)\b|\bcasting\b|\bmarcacao de cena\b|\belenco\b|\bator(?:es)?\b|\batriz(?:es)?\b|\baudic(?:ao|oes)\b"
 _PROD = (r"\bprodutor\w*|\bassistente (?:tecnic\w+(?:\(a\))? )?de (?:producao|direcao|palco|cenografia|figurino|iluminacao)\b|"
          r"\b(?:tecnic|operador|supervisor|coordenador)\S*[^.]{0,20}\b(?:palco|iluminacao|luz|som|producao)\b|\bcontrarregra\b|"
-         r"\bcenotecnic\w*|\bcamareir\w*|\bdire(?:tor|cao) de cena\b|\bfigurinista\b|\bcenograf\w*|\biluminador\w*|\bproducao (?:cultural|teatral|executiva)\b")
+         r"\bcenotecnic\w*|\bcamareir\w*|\bdire(?:tor|cao) de cena\b|\bfigurinista\b|\bcenograf\w*|\biluminador\w*|\bproducao (?:cultural|teatral|executiva)\b|\btecnic\S* (?:de|em) audiovisual\b")
 ATUACAO, PRODUCAO = re.compile(_ATUA), re.compile(_PROD)
 OFERTA = re.compile(r"\bvagas?\b|\bcadastros?\b|\bselecao\b|\btestes? (?:de|para)\b|\baudic(?:ao|oes)\b|\bcasting\b|\bfiguracao\b|\bmarcacao de cena\b|"
                     r"\b(?:busca|procura|contrata|convoca|recruta|seleciona)\w*\b[^.]{0,60}(?:" + _ATUA + "|" + _PROD + ")")
 SETOR = re.compile(r"\bth?eatr\w*|\btv\b|\btelevis\w+|\bseries?\b|\bnovelas?\b|\bstreaming\b|\bespetacul\w+|\bmusica(?:l|is)\b|\bpalco\b|"
-                   r"\bcenic\w+|\bfilmes?\b|\blonga\b|\bcurta\b|\bcinema\b|\baudiovisual\b|\bproducao cultural\b")
+                   r"\bcenic\w+|\bfilmes?\b|\blonga\b|\bcurta\b|\bcinema\b|\baudiovisual\b|\bproducao cultural\b|\bdanca\b|\bvagas culturais\b|\bgravac\w+")
 DATA = (r"(?P<d>\d{1,2})[ºo°]?\s*(?:(?:de\s+|/\s*)(?P<mes>" + "|".join(MESES) + r")(?:\s+de\s+(?P<a1>20\d\d))?"
         r"|/(?P<m>\d{1,2})(?:/(?P<a2>20\d\d|\d\d))?)(?!\d)")
 GENERICAS = set("""a o as os e de do da dos das em no na nos nas para por com ate um uma ao aos todo toda pais brasil
@@ -84,6 +84,16 @@ def limpar(t):
     return re.sub(r"\s+", " ", BeautifulSoup(html.unescape(t or ""), "html.parser").get_text(" ")).strip()
 
 
+def abrir_periodo(t, eventos=True):
+    """"11 a 25 de janeiro" e "dias 6 e 7 de janeiro" viram duas datas completas."""
+    def trocar(m):
+        antes = t[max(0, m.start() - 45):m.start()]
+        if eventos and re.search(r"\bfestival\b|\bevento\b|\bsera\b|\bocorre\w*|\bacontece\w*|\brealizad\w*|\bapresenta\w*|\btemporada\b", antes):
+            return m[0]                     # é o período do evento, não da inscrição
+        return f"{m[1]} de {m[3]}{m[4] or ''} a {m[2]} de {m[3]}{m[4] or ''}"
+    return re.sub(r"(?<![\d/:.,$])(\d{1,2})[ºo°]?\s+(?:a|ate|e)\s+(\d{1,2})[ºo°]?\s+de\s+(" + "|".join(MESES) + r")(\s+de\s+20\d\d)?\b", trocar, t)
+
+
 def montar_data(m, publicado):
     dia, mes = int(m["d"]), MESES.get(m["mes"]) if m["mes"] else int(m["m"])
     ano = m["a1"] or m["a2"]
@@ -93,14 +103,17 @@ def montar_data(m, publicado):
         if not publicado:
             return None                     # sem ano e sem data da notícia: não adivinhar
         d = date(publicado.year, mes, dia)
-        return d if d >= publicado else date(publicado.year + 1, mes, dia)
+        if d >= publicado:
+            return d
+        depois = date(publicado.year + 1, mes, dia)
+        return depois if (depois - publicado).days <= 200 else d
     except ValueError:
         return None
 
 
 def achar_prazo(texto, publicado):
     """Devolve (data, certeza). Só aceita data na mesma frase que fala de inscrição."""
-    t = simples(texto)
+    t = abrir_periodo(simples(texto))
     achadas = []
     for frase in re.split(r"(?<=[a-z0-9)])[.!?;]\s+(?=[a-z])|\s\|\s", t):
         if not (CHAMADA.search(frase) or re.search(r"\b(?:participar|candidatar(?:-se)?)\s+ate\b|\bprazo\b[^.]{0,30}\bate\b|\b(?:material|envi(?:e|ar|em)|candidat\w+|cadastros?)\b[^.]{0,40}\bate\b", frase)):
@@ -132,13 +145,18 @@ def vaga(titulo, texto, etiquetas=()):
     if re.search(r"\bcursos?\b|\bworkshop\b|\bpalestra\b|\baulas?\b|\boficina de (?!selecao)", t):
         return None
     mural = any(re.search(r"\bvagas?\b|\btrabalhos?\b|\btestes\b", simples(e)) for e in etiquetas)
-    if not (mural or OFERTA.search(t)) or not SETOR.search(t + " " + simples(texto)[:3000]):
+    if any(simples(e) == "testes" for e in etiquetas):       # seção de testes de elenco do Guia do Ator
+        return "Atuação"
+    if not (mural or OFERTA.search(t)) or not SETOR.search(" ".join([t, *map(simples, etiquetas), simples(texto)[:3000]])):
         return None
     return "Atuação" if ATUACAO.search(t) else "Produção" if PRODUCAO.search(t) else None
 
 
 NAO_PAGO = re.compile(r"\bnao remunerad\w+|\bsem (?:remuneracao|cache)\b|\b(?:trabalho|vaga|atuacao|participacao) voluntari[oa]\b|\bnao ha (?:remuneracao|cache)\b|\bcolaborativ[oa] e sem\b|\bpermuta\b")
 PAGO = re.compile(r"\bremunerad[oa]s?\b|\bremuneracao\b(?!:? nao)|\bcaches?\b(?!:? nao)|\bsalarios?\b(?!:? nao)|r\$ ?\d|\bclt\b|\bc\.l\.t\b|\bpj\b|\bbolsa[- ]auxilio\b")
+
+
+SO_DA_REGIAO = re.compile(r"\bprojetos culturais\b|\bincentivo cultural\b|\brenuncia fiscal\b|\bbolsa cultura\b|\bfazedores de cultura\b")
 
 
 def pagamento(texto):
@@ -245,10 +263,11 @@ def e_concurso(c):
 
 def datas_concurso(texto, publicado):
     """Acha quando abre, quando fecha a inscrição e o dia da prova."""
-    t, abre, fecha, prova = simples(texto), None, None, None
+    t, abre, fecha, prova = abrir_periodo(simples(texto), eventos=False), None, None, None
     simples_data = re.sub(r"\?P<\w+>", "?:", DATA)
-    for frase in re.split(r"(?<=[a-z0-9)])[.!?;]\s+(?=[a-z])", t):
-        if not fecha and re.search(r"\binscri\w+|\binteressad\w+|\bcandidat\w+|\bficha\b", frase) \
+    frases = re.split(r"(?<=[a-z0-9)])[.!?;]\s+(?=[a-z])", t)
+    for frase in frases:
+        if not fecha and re.search(r"\binscr[ie]\w+|\binteressad\w+|\bcandidat\w+|\bficha\b", frase) \
                 and not re.search(r"\bisenca\w*|\bvalid\w+|\bresultado\b|\brecurso\b|\btitulos\b", frase):
             m = re.search(r"\b(" + simples_data + r")[^.]{0,15}?\s(?:a|ate)\s+(?:as\s+[\dh:min ]+(?:do dia|de)\s+)?(?:o\s+)?(?:dia\s+)?" + DATA, frase)
             if m:
@@ -265,7 +284,7 @@ def datas_concurso(texto, publicado):
             m = re.search(r"\ba partir (?:de|do dia)\s+" + DATA, frase)
             if m and not abre:
                 abre = montar_data(m, publicado)
-        elif not abre and re.search(r"\binscri\w+", frase):
+        elif not abre and re.search(r"\binscr[ie]\w+", frase):
             m = re.search(r"\ba partir (?:de|do dia)\s+" + DATA, frase)
             abre = montar_data(m, publicado) if m else None
         if not prova and not re.search(r"\bgabarito|\bresultado|\bisenca|\binscri\w+ (?:serao|podem|devem|estarao)", frase):
@@ -273,6 +292,17 @@ def datas_concurso(texto, publicado):
             d = montar_data(m, publicado) if m else None
             if d and d > HOJE and (not fecha or d > fecha):
                 prova = d
+    if not fecha:                           # a frase não diz "inscrição", mas dá o período
+        for frase in frases:
+            if re.search(r"\bperiodo\b|\bnos dias\b", frase) and not re.search(r"\bprovas?\b|\bisenc\w+|\brecursos?\b|\bresultado\b|\bvalid\w+", frase):
+                m = re.search(r"\b(" + simples_data + r")[^.]{0,15}?\s(?:a|ate)\s+(?:o\s+)?(?:dia\s+)?" + DATA, frase)
+                if m:
+                    abre, fecha = montar_data(re.search(DATA, m[1]), publicado), montar_data(m, publicado)
+                    break
+    if not prova:
+        m = re.search(r"\bprovas?\b(?! de titulos)[^.]{0,120}?\b(?:aplicad\w+|realizad\w+|data provavel)[^.\d]{0,60}" + DATA, t)
+        d = montar_data(m, publicado) if m else None
+        prova = d if d and d > HOJE and (not fecha or d > fecha) else None
     return abre, fecha, prova
 
 
@@ -401,7 +431,10 @@ def ler_feed(nome, url, especializada=False, concursos=False):
         da_merda = dominio == "merda.substack.com" and "/p/" in link
         completo = e.content[0].value if e.get("content") else ""
         resumo = limpar(e.get("summary", ""))
-        yield {"titulo": limpar(e.get("title", "")), "link": link,
+        titulo = limpar(e.get("title", ""))
+        if nome == "Alerta do Google":
+            titulo = re.sub(r"\s+[-|–]\s+[^-|–]{2,35}$", "", titulo)
+        yield {"titulo": titulo, "link": link,
                "fonte": "Merda! Artes Cênicas" if da_merda else nome,
                "publicado": data_do_feed(e), "resumo": resumo, "etiquetas": [x.get("term") or "" for x in e.get("tags", [])],
                "texto": limpar(completo) if len(completo) > 600 else "", "especializada": especializada or da_merda, "concursos": concursos}
@@ -486,6 +519,13 @@ def analisar(c):
     t = simples(completo)
     if not trabalho and tipo_de(c["titulo"], completo) == "Oficina":
         raise Descarte("oficina ou curso")
+    if not trabalho and (any(simples(e) == "cursos" for e in c.get("etiquetas", ())) or re.search(r"\bintensivo\b", simples(c["titulo"]))):
+        raise Descarte("oficina ou curso")
+    if not trabalho and not TITULO_DE_CHAMADA.search(simples(c["titulo"])) and re.search(r"\bestrei\w+|\bem cartaz\b|\btemporada\b", simples(c["titulo"])):
+        raise Descarte("estreia, não chamada")
+    anos = [int(a) for a in re.findall(r"\b20\d\d\b", c["titulo"])]
+    if not prazo and anos and max(anos) < (publicado or HOJE).year:
+        raise Descarte(f"é de {max(anos)}")
     if trabalho and not pagamento(completo):
         raise Descarte("trabalho não remunerado")
     detalhes = []
@@ -496,6 +536,9 @@ def analisar(c):
     if trabalho:
         detalhes.append(pagamento(completo))
     lugares, onde = lugar(c["titulo"], f"{c['resumo']} {texto}")
+    if not trabalho and "Aceita todo o Brasil" not in detalhes and "mg" not in lugares \
+            and tipo_de(c["titulo"], completo) == "Edital" and SO_DA_REGIAO.search(simples(c["titulo"])):
+        raise Descarte(f"edital só para {onde or 'outra região'}")
     return {"id": hashlib.sha256(c["link"].encode()).hexdigest()[:12], "titulo": c["titulo"][:180], "lugares": lugares, "onde": onde,
             "tipo": trabalho or tipo_de(c["titulo"], completo), "prazo": prazo.isoformat() if prazo else None, "certeza": certeza,
             "detalhes": detalhes, "links": [{"fonte": c["fonte"] if c["fonte"] != "Alerta do Google"
@@ -531,7 +574,13 @@ def juntar(fichas, nova):
             continue
         if all(l["url"] != nova["links"][0]["url"] for l in f["links"]):
             f["links"].append(nova["links"][0])
-        if nova["tipo"] != "Concurso":
+        if nova["links"][0]["url"] == f["links"][0]["url"]:
+            for campo in ("titulo", "tipo", "detalhes", "lugares", "onde", "prova", "abre"):
+                if nova.get(campo):
+                    f[campo] = nova[campo]
+            if nova["prazo"] and f["prazo"] and nova["prazo"] < f["prazo"]:
+                f.update(prazo=nova["prazo"], certeza=nova["certeza"])
+        elif nova["tipo"] != "Concurso":
             f["detalhes"] = list(dict.fromkeys(f["detalhes"] + nova["detalhes"]))
         for campo in ("lugares", "onde", "prova", "abre"):
             if nova.get(campo) and not f.get(campo):
@@ -670,6 +719,10 @@ def main():
                 nova = analisar(c)
             except Descarte as motivo:
                 print(f"  - fora ({motivo}): {c['titulo'][:90]}")
+                if not c.get("nao_abriu"):          # estava no app por engano: sai
+                    for f in fichas:
+                        f["links"] = [l for l in f["links"] if l["url"] != c["link"]]
+                    fichas[:] = [f for f in fichas if f["links"]]
                 if c.get("nao_abriu"):
                     vistos.pop(marca, None)     # tenta abrir de novo na próxima
                 continue
