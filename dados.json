@@ -1,5 +1,5 @@
 {
- "varredura": "2026-12-30T15:31-03:00",
+ "varredura": "2026-12-30T17:58-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
@@ -96,6 +96,73 @@
  ],
  "fichas": [
   {
+   "id": "3270f3dad4ae",
+   "titulo": "Canal Foco procura 30 mulheres para gravação em São Paulo – ajuda de custo de R$ 100",
+   "lugares": [
+    "outro"
+   ],
+   "onde": "São Paulo",
+   "tipo": "Atuação",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "detalhes": [
+    "Remunerado"
+   ],
+   "links": [
+    {
+     "fonte": "Guia do Ator",
+     "url": "https://guiadoator.com.br/canal-foco-procura-30-mulheres-para-gravacao-em-sao-paulo-ajuda-de-custo-de-r-100/"
+    }
+   ],
+   "achado_em": "2026-12-30T17:58-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "0b504ee81950",
+   "titulo": "Vaga para Assistente de Produção- SP Escola de Dança",
+   "lugares": [
+    "outro"
+   ],
+   "onde": "São Paulo",
+   "tipo": "Produção",
+   "prazo": "2027-01-04",
+   "certeza": "encontrado",
+   "detalhes": [
+    "Remunerado"
+   ],
+   "links": [
+    {
+     "fonte": "Click Museus: vagas",
+     "url": "https://clickmuseus.com.br/vaga-para-assistente-de-producao-sp-escola-de-danca/"
+    }
+   ],
+   "achado_em": "2026-12-30T17:58-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "fe764d339105",
+   "titulo": "Vaga para Técnico de Audiovisual – SP Escola de Dança",
+   "lugares": [],
+   "onde": "",
+   "tipo": "Produção",
+   "prazo": "2027-01-04",
+   "certeza": "encontrado",
+   "detalhes": [
+    "Remunerado"
+   ],
+   "links": [
+    {
+     "fonte": "Click Museus: vagas",
+     "url": "https://clickmuseus.com.br/vaga-para-tecnico-de-audiovisual-sp-escola-de-danca/"
+    }
+   ],
+   "achado_em": "2026-12-30T17:58-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
    "id": "b649c861641e",
    "titulo": "Concurso Câmara de Ferros, Minas Gerais, tem edital publicado",
    "tipo": "Concurso",
@@ -155,7 +222,7 @@
    "prazo": "2027-03-30",
    "certeza": "encontrado",
    "abre": "2027-03-01",
-   "prova": null,
+   "prova": "2027-05-02",
    "lugares": [
     "mg",
     "uberlandia"
@@ -183,7 +250,7 @@
    "prazo": "2027-04-01",
    "certeza": "encontrado",
    "abre": "2027-03-01",
-   "prova": null,
+   "prova": "2027-04-11",
    "lugares": [
     "mg"
    ],
@@ -203,71 +270,8 @@
    "lembretes": []
   },
   {
-   "id": "a8c95320b86e",
-   "titulo": "O teatro volta ao palco mais antigo do RS: Satolep em Cena estreia em janeiro em Pelotas",
-   "lugares": [
-    "outro"
-   ],
-   "onde": "Rio Grande do Sul",
-   "tipo": "Festival",
-   "prazo": "2027-12-08",
-   "certeza": "encontrado",
-   "detalhes": [],
-   "links": [
-    {
-     "fonte": "brasildefato.com.br",
-     "url": "https://www.brasildefato.com.br/2026/12/30/o-teatro-volta-ao-palco-mais-antigo-do-rs-satolep-em-cena-estreia-em-janeiro-em-pelotas/"
-    }
-   ],
-   "achado_em": "2026-12-30T15:31-03:00",
-   "avisado": true,
-   "lembretes": []
-  },
-  {
-   "id": "4d45dfd3fc96",
-   "titulo": "Piauí abre edital de incentivo cultural com R$ 7,5 milhões em renúncia fiscal - O Fluminense",
-   "lugares": [
-    "outro"
-   ],
-   "onde": "Piauí",
-   "tipo": "Edital",
-   "prazo": "2027-04-30",
-   "certeza": "conferir",
-   "detalhes": [],
-   "links": [
-    {
-     "fonte": "ofluminense.com.br",
-     "url": "https://ofluminense.com.br/piaui-siec-edital-projetos-livres-2027-75-milhoes-inscricoes/"
-    }
-   ],
-   "achado_em": "2026-12-30T15:31-03:00",
-   "avisado": true,
-   "lembretes": []
-  },
-  {
-   "id": "65e99eae97ce",
-   "titulo": "Edital oferece R$ 7,5 milhões para projetos culturais no Piauí; veja como participar",
-   "lugares": [
-    "outro"
-   ],
-   "onde": "Piauí",
-   "tipo": "Edital",
-   "prazo": "2027-04-30",
-   "certeza": "encontrado",
-   "detalhes": [],
-   "links": [
-    {
-     "fonte": "portalodia.com",
-     "url": "https://portalodia.com/noticias/geral/edital-oferece-r-75-milhoes-para-projetos-culturais-no-piaui-veja-como-participar-600005459.html"
-    }
-   ],
-   "achado_em": "2026-12-30T15:31-03:00",
-   "avisado": true,
-   "lembretes": []
-  },
-  {
    "id": "f0b35c7b702d",
-   "titulo": "UFU abre concurso com salários de até R$ 13,7 mil - G1",
+   "titulo": "UFU abre concurso com salários de até R$ 13,7 mil",
    "tipo": "Concurso",
    "prazo": "2027-01-28",
    "certeza": "encontrado",
@@ -293,29 +297,8 @@
    "lembretes": []
   },
   {
-   "id": "837767cadb82",
-   "titulo": "Intensivo de Verão de Commedia dell’Arte, com Daniel Granieri, abre inscrições no Espaço Parlapatões",
-   "lugares": [
-    "outro"
-   ],
-   "onde": "São Paulo",
-   "tipo": "Edital",
-   "prazo": null,
-   "certeza": "nao_informado",
-   "detalhes": [],
-   "links": [
-    {
-     "fonte": "Guia do Ator",
-     "url": "https://guiadoator.com.br/intensivo-de-verao-de-commedia-dellarte-com-daniel-granieri-abre-inscricoes-no-espaco-parlapatoes/"
-    }
-   ],
-   "achado_em": "2026-12-30T03:14-03:00",
-   "avisado": true,
-   "lembretes": []
-  },
-  {
    "id": "1e8d6b83ced5",
-   "titulo": "BULI Extra - 4º Concurso Estudantil de Dramaturgia do Conservatório de Tatuí - Ano 2025",
+   "titulo": "BULI Extra - 4º Concurso Estudantil de Dramaturgia do Conservatório de Tatuí",
    "lugares": [
     "outro"
    ],
@@ -328,48 +311,6 @@
     {
      "fonte": "conservatoriodetatui.org.br",
      "url": "https://www.conservatoriodetatui.org.br/revista-digital/buli-extra-4o-concurso-dramaturgia/"
-    }
-   ],
-   "achado_em": "2026-12-30T03:14-03:00",
-   "avisado": true,
-   "lembretes": []
-  },
-  {
-   "id": "3c27136f6c14",
-   "titulo": "Caprichoso realiza última audição de toadas de 2026 - Portal Mazé Mourão",
-   "lugares": [
-    "outro"
-   ],
-   "onde": "Amazonas",
-   "tipo": "Atuação",
-   "prazo": "2027-11-29",
-   "certeza": "encontrado",
-   "detalhes": [
-    "Remunerado"
-   ],
-   "links": [
-    {
-     "fonte": "portalmazemourao.com.br",
-     "url": "https://portalmazemourao.com.br/parintins/caprichoso-realiza-ultima-audicao-de-toadas-de-2026/"
-    }
-   ],
-   "achado_em": "2026-12-30T03:14-03:00",
-   "avisado": true,
-   "lembretes": []
-  },
-  {
-   "id": "98b45976da02",
-   "titulo": "Bolsa Cultura 2027 tem 100 vagas em Anápolis, com bolsa de R$ 700 por mês",
-   "lugares": [],
-   "onde": "",
-   "tipo": "Edital",
-   "prazo": "2027-01-03",
-   "certeza": "encontrado",
-   "detalhes": [],
-   "links": [
-    {
-     "fonte": "enquantoissoemgoias.com",
-     "url": "https://www.enquantoissoemgoias.com/noticia/5188/anapolis/cidades/bolsa-cultura-2027-tem-100-vagas-em-anapolis-com-bolsa-de-r-700-por-mes-inscricoes-vao-ate-3-de-janeiro.html"
     }
    ],
    "achado_em": "2026-12-30T03:14-03:00",
@@ -407,9 +348,9 @@
    "id": "512ecb40a63d",
    "titulo": "Processo seletivo da Prefeitura de Volta Grande (MG): saiu edital",
    "tipo": "Concurso",
-   "prazo": null,
-   "certeza": "nao_informado",
-   "abre": null,
+   "prazo": "2027-01-07",
+   "certeza": "encontrado",
+   "abre": "2027-01-06",
    "prova": null,
    "lugares": [
     "mg"
@@ -432,12 +373,12 @@
   },
   {
    "id": "99e9871387ef",
-   "titulo": "Processo seletivo Câmara de Pequi (MG): edital e incrições",
+   "titulo": "Processo seletivo Câmara de Pequi (MG): edital e inscrições",
    "tipo": "Concurso",
    "prazo": null,
    "certeza": "nao_informado",
    "abre": null,
-   "prova": null,
+   "prova": "2027-01-17",
    "lugares": [
     "mg"
    ],
