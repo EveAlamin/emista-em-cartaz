@@ -1,5 +1,5 @@
 {
- "varredura": "2026-12-30T22:03-03:00",
+ "varredura": "2026-12-31T03:13-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
@@ -739,33 +739,6 @@
    "lembretes": []
   },
   {
-   "id": "4a48a64e952e",
-   "titulo": "Prefeitura de Ferros, Minas Gerais, lança editais de seletivo",
-   "tipo": "Concurso",
-   "prazo": "2026-12-30",
-   "certeza": "encontrado",
-   "abre": null,
-   "prova": null,
-   "lugares": [
-    "mg"
-   ],
-   "onde": "Minas Gerais",
-   "detalhes": [
-    "Processo seletivo",
-    "Até R$ 2.568",
-    "Nível fundamental"
-   ],
-   "links": [
-    {
-     "fonte": "Concursos abertos em Minas",
-     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/22/prefeitura-de-ferros-minas-gerais-lanca-editais-de-seletivo/"
-    }
-   ],
-   "achado_em": "2026-12-30T18:15-03:00",
-   "avisado": true,
-   "lembretes": []
-  },
-  {
    "id": "145f3e297465",
    "titulo": "Prefeitura de Itanhandu (MG) divulga seleção para Professor por meio da PND",
    "tipo": "Concurso",
@@ -921,33 +894,6 @@
     {
      "fonte": "Concursos abertos em Minas",
      "url": "https://concursosnobrasil.com/concursos/mg/2026/11/13/mg-prefeitura-de-olimpio-noronha-abre-vagas-em-seletivo-da-saude/"
-    }
-   ],
-   "achado_em": "2026-12-30T18:15-03:00",
-   "avisado": true,
-   "lembretes": []
-  },
-  {
-   "id": "364e95e9f38f",
-   "titulo": "Prefeitura de Ouro Branco (MG) abre 72 vagas em seletivo",
-   "tipo": "Concurso",
-   "prazo": "2026-12-30",
-   "certeza": "encontrado",
-   "abre": "2026-12-23",
-   "prova": "2027-01-10",
-   "lugares": [
-    "mg"
-   ],
-   "onde": "Minas Gerais",
-   "detalhes": [
-    "Processo seletivo",
-    "72 vagas",
-    "Nível fundamental, médio e superior"
-   ],
-   "links": [
-    {
-     "fonte": "Concursos abertos em Minas",
-     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/23/prefeitura-de-ouro-branco-mg-abre-72-vagas-em-seletivo/"
     }
    ],
    "achado_em": "2026-12-30T18:15-03:00",
@@ -1299,60 +1245,6 @@
     {
      "fonte": "Concursos abertos em Minas",
      "url": "https://concursosnobrasil.com/concursos/mg/2026/11/30/prefeitura-de-sao-jose-do-divino-mg-lanca-edital-com-18-vagas/"
-    }
-   ],
-   "achado_em": "2026-12-30T18:15-03:00",
-   "avisado": true,
-   "lembretes": []
-  },
-  {
-   "id": "67416c9f9d6f",
-   "titulo": "Prefeitura de São Romão MG lança edital para ACS e ACE de até R$ 3,2 mil",
-   "tipo": "Concurso",
-   "prazo": "2026-12-30",
-   "certeza": "encontrado",
-   "abre": "2026-11-30",
-   "prova": "2027-01-31",
-   "lugares": [
-    "mg"
-   ],
-   "onde": "Minas Gerais",
-   "detalhes": [
-    "Processo seletivo",
-    "Até R$ 3.242",
-    "Nível médio"
-   ],
-   "links": [
-    {
-     "fonte": "Concursos abertos em Minas",
-     "url": "https://concursosnobrasil.com/concursos/mg/2026/09/29/prefeitura-de-sao-romao-mg-lanca-edital-para-acs-e-ace-de-ate-r-32-mil/"
-    }
-   ],
-   "achado_em": "2026-12-30T18:15-03:00",
-   "avisado": true,
-   "lembretes": []
-  },
-  {
-   "id": "0f4af4a7ca55",
-   "titulo": "Prefeitura de Tocos do Moji (MG) anuncia seleção de nível médio",
-   "tipo": "Concurso",
-   "prazo": "2026-12-30",
-   "certeza": "encontrado",
-   "abre": "2026-11-30",
-   "prova": "2027-01-17",
-   "lugares": [
-    "mg"
-   ],
-   "onde": "Minas Gerais",
-   "detalhes": [
-    "Processo seletivo",
-    "Até R$ 3.242",
-    "Nível médio"
-   ],
-   "links": [
-    {
-     "fonte": "Concursos abertos em Minas",
-     "url": "https://concursosnobrasil.com/concursos/mg/2026/09/29/prefeitura-de-tocos-do-moji-mg-anuncia-selecao-de-nivel-medio/"
     }
    ],
    "achado_em": "2026-12-30T18:15-03:00",
@@ -1939,29 +1831,6 @@
    "achado_em": "2026-12-29T11:47-03:00",
    "avisado": true,
    "lembretes": []
-  },
-  {
-   "id": "eb582f319e40",
-   "titulo": "Edital Instituto Evoé e Sala EMS: R$ 25 mil e temporada no Teatro BTG Pactual Hall para 5 peças inéditas",
-   "tipo": "Edital",
-   "prazo": "2026-12-30",
-   "certeza": "encontrado",
-   "detalhes": [],
-   "links": [
-    {
-     "fonte": "Guia do Ator",
-     "url": "https://guiadoator.com.br/edital-instituto-evoe-e-sala-ems-r-25-mil-e-temporada-no-teatro-btg-pactual-hall-para-5-pecas-ineditas/"
-    }
-   ],
-   "achado_em": "2026-12-28T23:51-03:00",
-   "avisado": true,
-   "lembretes": [
-    1
-   ],
-   "lugares": [
-    "outro"
-   ],
-   "onde": "São Paulo"
   },
   {
    "id": "5434f43ecd5b",
