@@ -1,5 +1,5 @@
 {
- "varredura": "2026-12-31T03:13-03:00",
+ "varredura": "2026-12-31T15:52-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
@@ -103,6 +103,270 @@
   }
  ],
  "fichas": [
+  {
+   "id": "bd8a4fed0135",
+   "titulo": "Prefeitura de Caetanópolis MG tem 11 vagas em processo seletivo",
+   "tipo": "Concurso",
+   "prazo": "2027-01-12",
+   "certeza": "encontrado",
+   "abre": "2027-01-05",
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "11 vagas",
+    "Até R$ 3.078"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/31/prefeitura-de-caetanopolis-mg-tem-11-vagas-em-processo-seletivo/"
+    }
+   ],
+   "achado_em": "2026-12-31T15:52-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "51729168213c",
+   "titulo": "Prefeitura de Jaíba, em Minas Gerais, abre 204 vagas em seletivo",
+   "tipo": "Concurso",
+   "prazo": "2027-01-19",
+   "certeza": "encontrado",
+   "abre": "2027-01-11",
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "204 vagas",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/31/prefeitura-de-jaiba-em-minas-gerais-abre-204-vagas-em-seletivo/"
+    }
+   ],
+   "achado_em": "2026-12-31T15:52-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "04a45bc26b15",
+   "titulo": "Concurso Unificado MG: edital abre 307 vagas em seis órgãos",
+   "tipo": "Concurso",
+   "prazo": "2027-03-30",
+   "certeza": "encontrado",
+   "abre": "2027-03-01",
+   "prova": null,
+   "lugares": [
+    "mg",
+    "uberlandia"
+   ],
+   "onde": "Uberlândia, MG",
+   "detalhes": [
+    "307 vagas",
+    "Até R$ 4.551",
+    "Nível médio e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/31/concurso-unificado-mg-edital-abre-307-vagas-em-seis-orgaos/"
+    }
+   ],
+   "achado_em": "2026-12-31T15:52-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "77504994cbb6",
+   "titulo": "Concurso UFJF, em Minas Gerais, tem novo edital publicado",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "3 vagas",
+    "Até R$ 4.478",
+    "Nível técnico"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/31/concurso-ufjf-em-minas-gerais-tem-novo-edital-publicado/"
+    }
+   ],
+   "achado_em": "2026-12-31T15:52-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "9491a566de37",
+   "titulo": "Concurso DPU: Defensoria divulga edital com 14 vagas",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": "2027-03-14",
+   "lugares": [
+    "br",
+    "mg"
+   ],
+   "onde": "Nacional",
+   "detalhes": [
+    "14 vagas"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/2026/12/31/concurso-dpu-defensoria-divulga-edital-com-14-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-31T15:52-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "3a86d2edb313",
+   "titulo": "Concurso Rio do Prado, MG: Prefeitura divulga 37 vagas",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "37 vagas",
+    "Até R$ 2.680",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/31/concurso-rio-do-prado-mg-prefeitura-divulga-37-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-31T15:52-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "223367e043fe",
+   "titulo": "Processo seletivo Campo do Meio MG: Prefeitura anuncia vagas",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Até R$ 3.242",
+    "Nível médio"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/31/processo-seletivo-campo-do-meio-mg-prefeitura-anuncia-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-31T15:52-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "a6694eaf40f7",
+   "titulo": "Concurso AGU Unificado: edital divulgado com 170 vagas",
+   "tipo": "Concurso",
+   "prazo": "2027-01-28",
+   "certeza": "encontrado",
+   "abre": "2027-01-06",
+   "prova": "2027-03-21",
+   "lugares": [
+    "br"
+   ],
+   "onde": "Nacional",
+   "detalhes": [
+    "170 vagas",
+    "Nível superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos nacionais",
+     "url": "https://concursosnobrasil.com/concursos/br/2026/12/31/concurso-agu-unificado-edital-divulgado-com-170-vagas/"
+    }
+   ],
+   "achado_em": "2026-12-31T15:52-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "3c25226839fd",
+   "titulo": "FIT Rio Preto recebe inscrições de espetáculos para a edição de 2027",
+   "lugares": [],
+   "onde": "",
+   "tipo": "Edital",
+   "prazo": "2027-02-01",
+   "certeza": "encontrado",
+   "detalhes": [
+    "Inscrição gratuita",
+    "Aceita todo o Brasil"
+   ],
+   "links": [
+    {
+     "fonte": "rpindica.com.br",
+     "url": "https://www.rpindica.com.br/2026/12/fit-rio-preto-recebe-inscricoes-de.html"
+    },
+    {
+     "fonte": "riopreto.sp.gov.br",
+     "url": "https://www.riopreto.sp.gov.br/noticias/fit-rio-preto-2027-abre-inscricoes-para-espetaculos"
+    }
+   ],
+   "achado_em": "2026-12-31T15:52-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "18f16f3c0616",
+   "titulo": "Governo do Piauí disponibiliza R$7,5 milhões para edital do SIEC que irá apoiar projetos ...",
+   "lugares": [
+    "outro"
+   ],
+   "onde": "Piauí",
+   "tipo": "Edital",
+   "prazo": "2027-04-30",
+   "certeza": "encontrado",
+   "detalhes": [
+    "Aceita todo o Brasil"
+   ],
+   "links": [
+    {
+     "fonte": "mundodamusicamm.com.br",
+     "url": "https://mundodamusicamm.com.br/piaui-milhoes-edital-siec-projetos-cultura"
+    }
+   ],
+   "achado_em": "2026-12-31T15:52-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
   {
    "id": "1262980baa24",
    "titulo": "Concurso EPAMIG (Minas Gerais): edital e inscrições",
@@ -1430,7 +1694,7 @@
    "id": "f163b70bd2aa",
    "titulo": "Concurso DER (MG) tem 155 vagas em novo edital",
    "tipo": "Concurso",
-   "prazo": "2027-03-30",
+   "prazo": "2027-05-05",
    "certeza": "encontrado",
    "abre": "2027-03-01",
    "prova": "2027-05-02",
@@ -1452,11 +1716,64 @@
     {
      "fonte": "atlaspublico.com.br",
      "url": "https://atlaspublico.com.br/estados/mg/noticias/der-mg-abre-concurso-com-155-vagas-para-fiscais-e-gestores-116128"
+    },
+    {
+     "fonte": "teclemidia.com",
+     "url": "https://teclemidia.com/2026/12/31/der-mg-abre-concurso-com-155-vagas-de-niveis-medio-e-superior-veja-os-prazos/"
+    },
+    {
+     "fonte": "der.mg.gov.br",
+     "url": "https://www.der.mg.gov.br/noticias/4773-der-mg-publica-edital-de-concurso-publico-com-155-vagas-de-niveis-medio-e-superior"
+    },
+    {
+     "fonte": "folha.qconcursos.com",
+     "url": "https://folha.qconcursos.com/n/concurso-der-mg-2027-edital"
+    },
+    {
+     "fonte": "webterra.com.br",
+     "url": "https://webterra.com.br/2026/12/31/der-mg-abre-concurso-publico-com-155-vagas-e-provas-em-montes-clarosm/"
+    },
+    {
+     "fonte": "jornaldeuberaba.com.br",
+     "url": "https://www.jornaldeuberaba.com.br/noticia/173662/der-mg-publica-edital-de-concurso-publico-com-155-vagas-de-niveis-medio-e-superior"
+    },
+    {
+     "fonte": "itabiranet.com.br",
+     "url": "https://itabiranet.com.br/der-mg-abre-concurso-publico-com-155-vagas-para-niveis-medio-e-superior/"
+    },
+    {
+     "fonte": "acheconcursos.com.br",
+     "url": "https://www.acheconcursos.com.br/concursos-minas-gerais/concurso-der-mg-2027-edital-inscricao-95727"
+    },
+    {
+     "fonte": "regionalzao.com.br",
+     "url": "https://regionalzao.com.br/oportunidades/concurso-der-mg-vagas-uberlandia/"
+    },
+    {
+     "fonte": "conexao424.com.br",
+     "url": "https://conexao424.com.br/der-mg-publica-edital-de-concurso-publico-com-155-vagas-de-niveis-medio-e-superior/"
+    },
+    {
+     "fonte": "rcwtv.com.br",
+     "url": "https://www.rcwtv.com.br/noticia/der-mg-abre-concurso-publico-com-155-vagas-e-salarios-iniciais"
+    },
+    {
+     "fonte": "pciconcursos.com.br",
+     "url": "https://www.pciconcursos.com.br/noticias/der-mg-abre-concurso-publico-com-155-vagas-e-ganhos-extras-em-minas-gerais"
+    },
+    {
+     "fonte": "direcaoconcursos.com.br",
+     "url": "https://www.direcaoconcursos.com.br/noticias/edital-concurso-der-mg-publicado-2026"
+    },
+    {
+     "fonte": "tvsimbrasil.com.br",
+     "url": "https://tvsimbrasil.com.br/mg/minas-gerais/concursos/noticia/2026/12/30/der-mg-concurso-155-vagas-salario-2-78-mil"
     }
    ],
    "achado_em": "2026-12-30T15:31-03:00",
    "avisado": true,
-   "lembretes": []
+   "lembretes": [],
+   "prazo_antigo": "2027-03-30"
   },
   {
    "id": "d5b02f2978a2",
