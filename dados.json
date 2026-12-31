@@ -1,9 +1,9 @@
 {
- "varredura": "2026-12-31T15:52-03:00",
+ "varredura": "2026-12-31T18:25-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
-   "ok": false
+   "ok": true
   },
   {
    "nome": "Guia do Ator",
@@ -103,6 +103,205 @@
   }
  ],
  "fichas": [
+  {
+   "id": "f438bea57e82",
+   "titulo": "Inscrições Abertas para o Edital de Ocupação para Espetáculos de Artes Cênicas do CHC",
+   "lugares": [
+    "outro"
+   ],
+   "onde": "Rio Grande do Sul",
+   "tipo": "Edital",
+   "prazo": "2027-01-20",
+   "certeza": "encontrado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "Merda! Artes Cênicas",
+     "url": "https://merda.substack.com/p/inscricoes-abertas-para-o-edital-55c"
+    }
+   ],
+   "achado_em": "2026-12-31T18:25-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "b38d9b565e4b",
+   "titulo": "Inscrições Abertas para o Edital de Incentivo à Montagem de Novos Espetáculos do CHC",
+   "lugares": [
+    "outro"
+   ],
+   "onde": "Rio Grande do Sul",
+   "tipo": "Edital",
+   "prazo": "2027-01-20",
+   "certeza": "encontrado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "Merda! Artes Cênicas",
+     "url": "https://merda.substack.com/p/inscricoes-abertas-para-o-edital-f30"
+    }
+   ],
+   "achado_em": "2026-12-31T18:25-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "987f009fb3fb",
+   "titulo": "Inscrições Abertas para o Chamamento de Espetáculos PANDORA RECEBE",
+   "lugares": [
+    "outro"
+   ],
+   "onde": "São Paulo",
+   "tipo": "Edital",
+   "prazo": "2027-01-04",
+   "certeza": "encontrado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "Merda! Artes Cênicas",
+     "url": "https://merda.substack.com/p/inscricoes-abertas-para-o-chamamento"
+    }
+   ],
+   "achado_em": "2026-12-31T18:25-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "e697bd944b47",
+   "titulo": "Inscrições Abertas para o Festival Loucos Por Teatro",
+   "lugares": [
+    "outro"
+   ],
+   "onde": "Rio Grande do Norte",
+   "tipo": "Festival",
+   "prazo": "2027-01-11",
+   "certeza": "encontrado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "Merda! Artes Cênicas",
+     "url": "https://merda.substack.com/p/inscricoes-abertas-para-o-festival-0ca"
+    }
+   ],
+   "achado_em": "2026-12-31T18:25-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "aa00888981b0",
+   "titulo": "Vaga para Produção no Grupo Teatral Parlapatões em São Paulo",
+   "lugares": [
+    "outro"
+   ],
+   "onde": "São Paulo",
+   "tipo": "Edital",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "Merda! Artes Cênicas",
+     "url": "https://merda.substack.com/p/vaga-para-producao-no-grupo-teatral"
+    }
+   ],
+   "achado_em": "2026-12-31T18:25-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "67b1c421b1b9",
+   "titulo": "Inscrições Abertas para o Festival Palco Giratório Sesc em Porto Alegre",
+   "lugares": [
+    "outro"
+   ],
+   "onde": "Rio Grande do Sul",
+   "tipo": "Festival",
+   "prazo": "2027-01-12",
+   "certeza": "encontrado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "Merda! Artes Cênicas",
+     "url": "https://merda.substack.com/p/inscricoes-abertas-para-o-festival-47f"
+    }
+   ],
+   "achado_em": "2026-12-31T18:25-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "8d06c6805403",
+   "titulo": "Inscrições Abertas para a 14ª edição do Verão Teatral",
+   "lugares": [
+    "outro"
+   ],
+   "onde": "Santa Catarina",
+   "tipo": "Edital",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "detalhes": [],
+   "links": [
+    {
+     "fonte": "Merda! Artes Cênicas",
+     "url": "https://merda.substack.com/p/inscricoes-abertas-para-a-14-edicao"
+    }
+   ],
+   "achado_em": "2026-12-31T18:25-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "49c61b8589c9",
+   "titulo": "Processo seletivo Machacalis, MG: Prefeitura publica edital",
+   "tipo": "Concurso",
+   "prazo": "2027-01-05",
+   "certeza": "encontrado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Processo seletivo",
+    "Nível fundamental"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/31/processo-seletivo-machacalis-mg-prefeitura-publica-edital/"
+    }
+   ],
+   "achado_em": "2026-12-31T18:25-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
+  {
+   "id": "d04f8b14cc11",
+   "titulo": "Câmara de Guapé (MG) publica edital de concurso",
+   "tipo": "Concurso",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "abre": null,
+   "prova": null,
+   "lugares": [
+    "mg"
+   ],
+   "onde": "Minas Gerais",
+   "detalhes": [
+    "Até R$ 6.000",
+    "Nível fundamental, médio, técnico e superior"
+   ],
+   "links": [
+    {
+     "fonte": "Concursos em Minas Gerais",
+     "url": "https://concursosnobrasil.com/concursos/mg/2026/12/31/camara-de-guape-mg-publica-edital-de-concurso/"
+    }
+   ],
+   "achado_em": "2026-12-31T18:25-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
   {
    "id": "bd8a4fed0135",
    "titulo": "Prefeitura de Caetanópolis MG tem 11 vagas em processo seletivo",
@@ -2221,7 +2420,7 @@
   },
   {
    "id": "catarse2027",
-   "titulo": "Catarse - Festival de Cenas Curtas, Indaiatuba",
+   "titulo": "Inscrições Abertas para o Catarse - Festival de Cenas Curtas",
    "tipo": "Festival",
    "prazo": "2027-01-10",
    "certeza": "encontrado",
@@ -2236,7 +2435,11 @@
    ],
    "achado_em": "2026-12-28T20:29-03:00",
    "avisado": true,
-   "lembretes": []
+   "lembretes": [],
+   "lugares": [
+    "outro"
+   ],
+   "onde": "São Paulo"
   },
   {
    "id": "saomateus27",
@@ -2274,11 +2477,19 @@
     {
      "fonte": "Porto Ferreira Hoje",
      "url": "https://www.portoferreirahoje.com.br/noticia/2026/12/15/inscricoes-abertas-para-selecao-de-espetaculos-e-oficinas-da-primeira-edicao-do-festefe-em-porto-ferreira/"
+    },
+    {
+     "fonte": "Merda! Artes Cênicas",
+     "url": "https://merda.substack.com/p/inscricoes-abertas-para-o-festival-bb1"
     }
    ],
    "achado_em": "2026-12-28T20:29-03:00",
    "avisado": true,
-   "lembretes": []
+   "lembretes": [],
+   "lugares": [
+    "outro"
+   ],
+   "onde": "São Paulo"
   }
  ]
 }
