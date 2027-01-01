@@ -1,5 +1,5 @@
 {
- "varredura": "2027-01-01T03:47-03:00",
+ "varredura": "2027-01-01T15:54-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
@@ -572,9 +572,9 @@
    "id": "1262980baa24",
    "titulo": "Concurso EPAMIG (Minas Gerais): edital e inscrições",
    "tipo": "Concurso",
-   "prazo": null,
-   "certeza": "nao_informado",
-   "abre": null,
+   "prazo": "2027-04-08",
+   "certeza": "encontrado",
+   "abre": "2027-03-10",
    "prova": null,
    "lugares": [
     "mg"
@@ -587,6 +587,18 @@
     {
      "fonte": "Concursos em Minas Gerais",
      "url": "https://concursosnobrasil.com/concursos/mg/2026/12/30/concurso-epamig-minas-gerais-edital-e-inscricoes/"
+    },
+    {
+     "fonte": "otempo.com.br",
+     "url": "https://www.otempo.com.br/agro/2027/1/1/epamig-lanca-edital-de-concurso-publico-apos-hiato-de-20-anos-e-oferece-salarios-ate-r-6-500"
+    },
+    {
+     "fonte": "jornaldeuberaba.com.br",
+     "url": "https://www.jornaldeuberaba.com.br/noticia/173674/epamig-publica-edital-de-concurso-publico-com-257-vagas-de-niveis-medio-e-superior"
+    },
+    {
+     "fonte": "paracatunews.com.br",
+     "url": "https://paracatunews.com.br/noticia/92722/epamig-publica-edital-de-concurso-publico-com-257-vagas-de-niveis-medio-e-superior"
     }
    ],
    "achado_em": "2026-12-30T18:15-03:00",
@@ -1251,6 +1263,10 @@
     {
      "fonte": "Concursos abertos em Minas",
      "url": "https://concursosnobrasil.com/concursos/mg/2026/11/09/concurso-prefeitura-de-itueta-mg-oferta-79-vagas-em-edital/"
+    },
+    {
+     "fonte": "g1.globo.com",
+     "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/31/prefeitura-de-itueta-abre-concurso-publico-com-79-vagas-e-salarios-de-ate-r-37-mil.ghtml"
     }
    ],
    "achado_em": "2026-12-30T18:15-03:00",
@@ -1975,6 +1991,22 @@
     {
      "fonte": "tvsimbrasil.com.br",
      "url": "https://tvsimbrasil.com.br/mg/minas-gerais/concursos/noticia/2026/12/30/der-mg-concurso-155-vagas-salario-2-78-mil"
+    },
+    {
+     "fonte": "diariodoaco.com.br",
+     "url": "https://www.diariodoaco.com.br/noticia/139541-der-mg-publica-edital-de-concurso-publico-com-155-vagas-de-niveis-medio-e-superior"
+    },
+    {
+     "fonte": "jornalcorreiodacidade.com.br",
+     "url": "https://www.jornalcorreiodacidade.com.br/noticias/52641-dermg-publica-edital-de-concurso-publico-com-155-vagas-de-niveis-medio-e-superior"
+    },
+    {
+     "fonte": "lavras24horas.com.br",
+     "url": "https://lavras24horas.com.br/portal/der-mg-anuncia-concurso-publico-com-155-vagas-de-niveis-medio-e-superior-e-provas-em-varginha/"
+    },
+    {
+     "fonte": "paranaibamais.com.br",
+     "url": "https://paranaibamais.com.br/empregos-e-concursos/concurso-do-der-mg-tem-vagas-para-uberlandia-e-regiao-veja-como-participar/"
     }
    ],
    "achado_em": "2026-12-30T15:31-03:00",
@@ -2029,6 +2061,10 @@
     {
      "fonte": "g1.globo.com",
      "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/29/ufu-abre-concurso-com-salarios-de-ate-r-137-mil.ghtml"
+    },
+    {
+     "fonte": "imprensa24h.com.br",
+     "url": "https://imprensa24h.com.br/concurso-ufu-23-vagas-professor-inscricoes-janeiro-2027/"
     }
    ],
    "achado_em": "2026-12-30T15:31-03:00",
