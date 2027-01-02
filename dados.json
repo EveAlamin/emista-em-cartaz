@@ -1,5 +1,5 @@
 {
- "varredura": "2027-01-01T22:13-03:00",
+ "varredura": "2027-01-02T03:03-03:00",
  "fontes": [
   {
    "nome": "Merda! Artes Cênicas",
@@ -103,6 +103,27 @@
   }
  ],
  "fichas": [
+  {
+   "id": "67fb6cf98af5",
+   "titulo": "Convocação aberta para formar o elenco municipal de teatro",
+   "lugares": [],
+   "onde": "",
+   "tipo": "Atuação",
+   "prazo": null,
+   "certeza": "nao_informado",
+   "detalhes": [
+    "Pagamento não informado"
+   ],
+   "links": [
+    {
+     "fonte": "concordia.gob.ar",
+     "url": "https://www.concordia.gob.ar/pt/noticias/convocatoria-abierta-para-conformar-el-elenco-municipal-de"
+    }
+   ],
+   "achado_em": "2027-01-02T03:03-03:00",
+   "avisado": true,
+   "lembretes": []
+  },
   {
    "id": "f438bea57e82",
    "titulo": "Inscrições Abertas para o Edital de Ocupação para Espetáculos de Artes Cênicas do CHC",
